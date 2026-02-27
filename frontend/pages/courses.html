@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Course Details - Certed Technologies</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Explore professional IT courses at Certed Technologies including Data Science, Java Full Stack, Python, and more.">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../public/css/style.css">
+
+<style>
+body { scroll-behavior: smooth; }
+
+.hero-gradient{
+background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.card { border-radius: 12px; }
+
+.purchase-success{display:none;}
+
+.course-badge{
+font-size:13px;
+padding:5px 10px;
+border-radius:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<div id="header-placeholder">
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm"
+     style="position: relative; z-index: 9999;">
+<div class="container">
+
+<a class="navbar-brand fw-bold text-primary" href="#">
+    <i class="fas fa-graduation-cap"></i> Certed Technologies
+</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav"
+     style="position: relative; z-index: 9999;">
+
+<ul class="navbar-nav ms-auto align-items-lg-center">
+
+<li class="nav-item">
+<a class="nav-link" href="../pages/index.html">Home</a>
+</li>
+
+<!-- COURSES DROPDOWN -->
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+Courses
+</a>
+
+<div class="dropdown-menu p-3 shadow-lg border-0 rounded-3">
+
+<a class="dropdown-item mb-2 p-2 hover-effect" href="data-analytics.html">
+<i class="fas fa-chart-line me-2 text-primary"></i>
+Data Analytics
+</a>
+
+<a class="dropdown-item mb-2 p-2 hover-effect" href="data-science.html">
+<i class="fas fa-brain me-2 text-success"></i>
+Data Science
+</a>
+
+<a class="dropdown-item mb-2 p-2 hover-effect" href="java-fullstack.html">
+<i class="fas fa-layer-group me-2 text-warning"></i>
+Java Full Stack
+</a>
+
+<a class="dropdown-item p-2 hover-effect" href="java.html">
+<i class="fas fa-code me-2 text-info"></i>
+Java Programming
+</a>
+<a class="dropdown-item p-2 hover-effect" href="CyberSecurity&FullStackSecureDevelopment.html">
+<i class="fas fa-shield-alt me-2 text-info"></i>
+Cyber Security
+</a>
+<a class="dropdown-item p-2 hover-effect" href="full stack web development.html">
+<i class="fas fa-laptop-code me-2 text-info"></i>
+full stack web development
+</a>
+<a class="dropdown-item p-2 hover-effect" href="Full-Stack-Cloud&DevOps-Engineering.html">
+<i class="fas fa-server me-2 text-info"></i>
+ Full Stack Cloud Engineering
+</a>
+<a class="dropdown-item p-2 hover-effect" href="fullstackmobileappdevelopment.html">
+<i class="fas fa-mobile me-2 text-info"></i>
+ Mobile App Development
+</a>
+
+<!-- MASTER COURSES SUB DROPDOWN -->
+<div class="dropdown-submenu position-relative">
+
+<a class="dropdown-item dropdown-toggle p-2 hover-effect" href="#">
+    <i class="fas fa-star me-2 text-danger"></i>
+    Master Courses
+</a>
+
+<ul class="dropdown-menu position-absolute start-100 top-0 shadow border-0 rounded-3">
+
+<li>
+<a class="dropdown-item" href="master-data-science.html">
+    Master Data Science
+</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="master-fullstack.html">
+    Master Full Stack Development
+</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="master-cybersecurity.html">
+    Master Cyber Security
+</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="master-ai-ml.html">
+    Master AI & ML
+</a>
+</li>
+
+</ul>
+</div>
+
+</div>
+</li>
+
+<li class="nav-item">
+    <a class="nav-link" href="../pages/about.html">About Us</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="http://127.0.0.1:5501/frontend/pages/contact.html">Contact</a>
+</li>
+
+<li class="nav-item" id="authButtons">
+    <!-- Auth buttons will be loaded dynamically -->
+    <a class="btn btn-outline-primary btn-sm me-2" href="../pages/login.html">
+        <i class="fas fa-sign-in-alt"></i> Login
+    </a>
+    <a class="btn btn-primary btn-sm" href="../pages/register.html">
+        <i class="fas fa-user-plus"></i> Register
+    </a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero-gradient text-white py-5">
+<div class="container">
+<h1 class="display-3 fw-bold text-white mb-4"> All Course</h1>
+<p class="lead text-white-50 mb-4">Professional certification program</p>
+<span class="badge bg-warning text-dark course-badge" id="courseLevel">Beginner Friendly</span>
+</div>
+</section>
+
+<!-- ================= MAIN CONTENT ================= -->
+<section class="py-5">
+<div class="container">
+<div class="row">
+
+<!-- LEFT SIDE -->
+<div class="col-lg-8">
+
+<div class="card mb-4 shadow-sm">
+<div class="card-header bg-primary text-white">
+<h5>Course Overview</h5>
+</div>
+<div class="card-body">
+<p id="courseOverview">
+Boost your career with Certed Technologies by learning industry-ready skills through hands-on projects and real-time case studies. Gain practical experience, master the latest tools, and become job-ready for IT and tech roles. Our training bridges the gap between theory and real-world application.
+</p>
+</div>
+</div>
+
+<div class="card mb-4 shadow-sm">
+<div class="card-header bg-primary text-white">
+<h5>What You'll Learn</h5>
+</div>
+<div class="card-body">
+<ul id="courseLearn">
+<li>Industry Practical Skills</li>
+<li>Hands-on Projects</li>
+<li>Live Training Sessions</li>
+<li>Certification Guidance</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+
+<!-- RIGHT SIDE PURCHASE PANEL -->
+<div class="col-lg-4">
+
+<div class="card shadow sticky-top" style="top: 100px;">
+<div class="card-body">
+
+<h4 class="text-center text-primary" id="coursePrice">₹0</h4>
+<p class="text-center text-muted text-decoration-line-through" id="courseOldPrice">₹0</p>
+<span class="badge bg-primary d-block text-center mb-3">Limited Offer</span>
+
+<hr>
+
+<h5>Enroll Now</h5>
+
+<form id="purchaseForm">
+
+<div class="mb-3">
+<label>Full Name</label>
+<input type="text" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label>Email</label>
+<input type="email" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label>Phone</label>
+<input type="tel" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label>City</label>
+<input type="text" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label>Payment Method</label>
+<select class="form-control">
+<option>UPI</option>
+<option>Credit Card</option>
+<option>Debit Card</option>
+<option>Net Banking</option>
+</select>
+</div>
+
+<button type="submit" class="btn btn-primary w-100">
+Confirm Enrollment
+</button>
+
+</form>
+
+<div class="alert alert-success mt-3 purchase-success" id="successBox">
+Enrollment Successful 🎉
+</div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ================= RELATED COURSES ================= -->
+<section class="featured-courses-section py-5 bg-light">
+<div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Explore <span class="text-primary">More Courses</span></h2>
+    </div>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+<div class="card text-center shadow-sm">
+<div class="card-body">
+<h5>Data Analytics</h5>
+<a href="data-analytics.html" class="btn btn-primary btn-sm">Open</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card text-center shadow-sm">
+<div class="card-body">
+<h5>Data Science</h5>
+<a href="data-science.html" class="btn btn-primary btn-sm">Open</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card text-center shadow-sm">
+<div class="card-body">
+<h5>Java Full Stack</h5>
+<a href="java-fullstack.html" class="btn btn-primary btn-sm">Open</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card text-center shadow-sm">
+<div class="card-body">
+<h5>Java Programming</h5>
+<a href="java.html" class="btn btn-primary btn-sm">Open</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="card text-center shadow-sm">
+<div class="card-body">
+<h5>Full Stack Cyber Security</h5>
+<a href="CyberSecurity&FullStackSecureDevelopment.html" class="btn btn-primary btn-sm">Open</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="card text-center shadow-sm">
+<div class="card-body">
+<h5>Full Stack Web Development</h5>
+<a href="full stack web development.html" class="btn btn-primary btn-sm">Open</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="card text-center shadow-sm">
+<div class="card-body">
+<h5>Full Stack Cloud Engineering</h5> 
+<a href="Full-Stack-Cloud&DevOps-Engineering.html" class="btn btn-primary btn-sm">Open</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="card text-center shadow-sm">
+<div class="card-body">
+<h5>Mobile App Development</h5> 
+<a href="fullstackmobileappdevelopment.html" class="btn btn-primary btn-sm">Open</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4">
+            <!-- About Section -->
+            <div class="col-lg-4 col-md-6">
+                <h5 class="fw-bold mb-3">
+                    <i class="fas fa-graduation-cap text-primary"></i> Certed Technologies
+                </h5>
+                <p class="text-white-50">
+                    Leading IT training institute providing professional courses with industry-recognized certifications. 
+                    Transform your career with our expert-led programs.
+                </p>
+                <div class="social-links mt-3">
+                    <a href="https://www.facebook.com/certedtechnologies" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="https://www.linkedin.com/company/certed-technologies/" class="text-white me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+                    <a href="https://www.instagram.com/certed_tech/" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="https://www.youtube.com/@CertEDTechnologies" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <h5 class="fw-bold mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/courses.html" class="text-white-50 text-decoration-none">All Courses</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/about.html" class="text-white-50 text-decoration-none">About Us</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/blog.html" class="text-white-50 text-decoration-none">Blog</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Popular Courses -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-3">Popular Courses</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="/courses?category=web-development" class="text-white-50 text-decoration-none">Web Development</a></li>
+                    <li class="mb-2"><a href="/courses?category=python" class="text-white-50 text-decoration-none">Python Programming</a></li>
+                    <li class="mb-2"><a href="/courses?category=data-science" class="text-white-50 text-decoration-none">Data Science</a></li>
+                    <li class="mb-2"><a href="/courses?category=cloud" class="text-white-50 text-decoration-none">Cloud Computing</a></li>
+                    <li class="mb-2"><a href="/courses?category=cybersecurity" class="text-white-50 text-decoration-none">Cybersecurity</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-3">Contact Us</h5>
+                <ul class="list-unstyled text-white-50">
+                    <li class="mb-2">
+                        <i class="fas fa-map-marker-alt me-2"></i>
+                        Noida, Delhi NCR, India <br>Gwalior, Madhya Pradesh, India
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-phone me-2"></i>
+                        +91-8920158923
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-envelope me-2"></i>
+                        support@certedtechnologies.com
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-clock me-2"></i>
+                        Mon - Sat: 9:00 AM - 9:00 PM
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr class="border-secondary my-4">
+
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0 text-white-50">
+                    &copy; 2016 Certed Technologies. All Rights Reserved.
+                </p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="#" class="text-white-50 text-decoration-none me-3">Privacy Policy</a>
+                <a href="#" class="text-white-50 text-decoration-none me-3">Terms & Conditions</a>
+                <a href="#" class="text-white-50 text-decoration-none">Refund Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<style>
+/* ===== Purple Default Button ===== */
+.btn-outline-primary{
+    color: #6f42c1;
+    border-color: #6f42c1;
+}
+
+.btn-outline-primary:hover{
+    background-color: #6f42c1;
+    color: #fff;
+}
+
+/* ===== Click par Blue ===== */
+.btn-outline-primary:active,
+.btn-outline-primary.active{
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+    color: #fff !important;
+}
+</style>
+
+<script>
+
+/* ===== Dynamic Course Loader ===== */
+
+const courseData = {
+"data-analytics.html":{
+title:"Data Analytics",
+tagline:"Master Excel, SQL, Power BI & Python",
+price:"₹15,000",
+oldPrice:"₹20,000",
+level:"Beginner Friendly"
+},
+"data-science.html":{
+title:"Data Science",
+tagline:"Machine Learning & AI Specialization",
+price:"₹30,000",
+oldPrice:"₹40,000",
+level:"Advanced"
+},
+"java-fullstack.html":{
+title:"Java Full Stack",
+tagline:"Frontend + Backend Development",
+price:"₹25,000",
+oldPrice:"₹35,000",
+level:"Intermediate"
+},
+"java.html":{
+title:"Java Programming",
+tagline:"Core & Advanced Java Concepts",
+price:"₹12,000",
+oldPrice:"₹18,000",
+level:"Beginner"
+}
+};
+
+const path = window.location.pathname.split("/").pop();
+
+if(courseData[path]){
+document.getElementById("courseTitle").innerText=courseData[path].title;
+document.getElementById("courseTagline").innerText=courseData[path].tagline;
+document.getElementById("coursePrice").innerText=courseData[path].price;
+document.getElementById("courseOldPrice").innerText=courseData[path].oldPrice;
+document.getElementById("courseLevel").innerText=courseData[path].level;
+}
+
+document.getElementById("purchaseForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("successBox").style.display="block";
+this.reset();
+});
+
+</script>
+
+</body>
+</html>

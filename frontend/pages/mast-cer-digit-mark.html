@@ -1,0 +1,1759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certed Technologies |MASTER CERTIFICATE IN DIGITAL MARKETING</i> Training in Noida</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ============================================
+   ROOT VARIABLES
+============================================ */
+:root {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+    --dark-color: #212529;
+    --light-color: #f8f9fa;
+    --white: #ffffff;
+}
+
+/* ============================================
+   GLOBAL
+============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--light-color);
+    color: #333;
+    overflow-x: hidden;
+}
+
+section {
+    padding: 100px 0;
+}
+
+/* ============================================
+   NAVBAR STYLE
+============================================ */
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: var(--white);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 15px 60px;
+    z-index: 1000;
+
+    /* ADD THIS */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* Nav Links Container */
+nav {
+    margin-left: auto;   /* Push nav to right */
+}
+
+/* Nav Links */
+nav a {
+    margin-left: 20px;
+    font-weight: 500;
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+/* ============================================
+   HERO SECTION
+============================================ */
+#home {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    text-align: center;
+    padding-top: 120px;
+}
+
+#home h2 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.hero-btn {
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: var(--white);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ============================================
+   CARDS (Modern Bootstrap Style)
+============================================ */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    background: var(--white);
+    padding: 30px;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,0.2);
+}
+
+/* ============================================
+   TABLE
+============================================ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ============================================
+   TESTIMONIAL CARD
+============================================ */
+.testimonial {
+    background: var(--light-color);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: none;
+}
+
+.testimonial.active {
+    display: block;
+}
+
+/* ============================================
+   FORM STYLE
+============================================ */
+form {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(102,126,234,0.2);
+    outline: none;
+}
+
+form button {
+    background: var(--primary-color);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   FOOTER
+============================================ */
+footer {
+    background: var(--dark-color);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* ============================================
+   ANIMATION
+============================================ */
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ============================================
+   RESPONSIVE
+============================================ */
+@media(max-width:768px){
+    header{
+        padding: 15px 20px;
+    }
+
+    #home h2{
+        font-size: 32px;
+    }
+}
+
+</style>
+
+ 
+</head>
+
+<body>
+
+<header>
+<h1>Certed Technologies</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#curriculum">Curriculum</a>
+<a href="#schedule">Schedule</a>
+<a href="#tools">Tools</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- 1 HOME -->
+<!-- CORPORATE HERO SECTION -->
+<section class="corporate-hero">
+    <div class="hero-wrapper">
+
+        <!-- LEFT CONTENT -->
+        <div class="hero-left">
+
+            <span class="badge">Top Rated Master Certificate in Building Information Modeling (BIM) in Noida</span>
+
+            <h1>
+                 Master Certificate in Building Information Modeling (BIM) Training in Noida with 
+                <span>Real-Time Projects & Placement Support</span>
+            </h1>
+
+            <div class="rating-box">
+                ⭐ 1960+ Ratings | <strong>4.9/5</strong> Student Satisfaction
+            </div>
+
+            <p>
+                Join our training program to upgrade your
+                skills and accelerate your career growth
+                with confidence and excellence
+            </p>
+
+            <ul class="hero-features">
+                <li>✔ Real-World Industry Experience</li>
+                <li>✔ Professional Networking Ecosystem</li>
+                <li>✔ Experiential Skill-Based Training</li>
+                <li>✔ Personalized Career Roadmapping</li>
+            </ul>
+
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary">Enroll Now</a>
+                <a href="#" class="btn-outline">Download Brochure</a>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE IMAGE + FORM -->
+        <div class="hero-right">
+
+            <div class="form-card">
+                <h3>Book Free Demo Class</h3>
+
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+                <input type="tel" placeholder="Phone Number">
+                
+                <button class="form-btn">Register Now</button>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://res.cloudinary.com/dthpnue1d/image/upload/v1720511867/What_Defines_a_Custom_App_Development_786a541f0b.jpg" alt="Data Analytics Training">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<style>
+  /* ============================================
+   CORPORATE HERO (Modern Gradient Style)
+============================================ */
+
+.corporate-hero {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    padding: 120px 0 100px 0;
+    position: relative;
+    overflow: hidden;
+    color: var(--white);
+}
+
+.corporate-hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top right, rgba(255,255,255,0.08), transparent 60%);
+    top: 0;
+    left: 0;
+}
+
+/* WRAPPER */
+.hero-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
+}
+
+/* LEFT SIDE */
+.hero-left {
+    flex: 1;
+    min-width: 320px;
+}
+
+.badge {
+    background: var(--warning-color, #ffc107);
+    color: #000;
+    padding: 6px 18px;
+    font-size: 13px;
+    border-radius: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.hero-left h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-left h1 span {
+    background: linear-gradient(135deg, #ffffff, #dbeafe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.rating-box {
+    background: rgba(255,255,255,0.15);
+    padding: 10px 20px;
+    border-radius: 30px;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 14px;
+    backdrop-filter: blur(10px);
+}
+
+.hero-left p {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: rgba(255,255,255,0.85);
+}
+
+/* FEATURES */
+.hero-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.hero-features li {
+    margin-bottom: 10px;
+    font-size: 16px;
+    position: relative;
+    padding-left: 22px;
+}
+
+.hero-features li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #00ffcc;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+.hero-buttons a {
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    margin-right: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: var(--white);
+    color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.btn-outline {
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* RIGHT SIDE */
+.hero-right {
+    flex: 1;
+    min-width: 320px;
+    position: relative;
+}
+
+/* FORM CARD */
+.form-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    color: #333;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.form-card:hover {
+    transform: translateY(-5px);
+}
+
+.form-card h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.form-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.form-card input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(102,126,234,0.2);
+    outline: none;
+}
+
+.form-btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-btn:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* HERO IMAGE */
+.hero-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .hero-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-left h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons a {
+        margin-bottom: 10px;
+    }
+}
+
+</style>
+
+
+
+
+<!-- 2 ABOUT -->
+
+<section id="about" class="fade">
+  <div class="container">
+    <h2>Why Choose Our Digital Marketing Program?</h2>
+    
+    <p class="intro-text">
+      Digital Marketing is the practice of promoting products, services, and brands
+      using digital channels such as search engines, websites, social media
+      platforms, email, mobile apps, and online advertising networks. It enables
+      businesses to connect with their target audience in a measurable, cost
+      effective, and highly targeted manner.
+    </p>
+
+    <!-- Full Description Card -->
+    <div class="description-card">
+      <h3>Digital Marketing Training Program</h3>
+
+      <p>
+        In today’s digitally driven economy, consumers rely heavily on online platforms
+        to research, compare, and purchase products. Digital marketing helps
+        organizations reach the right audience at the right time with the right
+        message by leveraging data, analytics, and technology.
+      </p>
+
+      <p>
+        Unlike traditional marketing, digital marketing allows real-time tracking of
+        performance, audience behavior analysis, and continuous optimization of
+        campaigns. This makes it one of the most powerful tools for business growth,
+        brand building, and customer engagement.
+      </p>
+
+      <h4>Key Areas Covered:</h4>
+      <ul>
+        <li>Search Engine Optimization (SEO)</li>
+        <li>Social Media Marketing (SMM)</li>
+        <li>Google Ads & PPC Advertising</li>
+        <li>Email Marketing & Automation</li>
+        <li>Content Marketing & Branding</li>
+        <li>Web Analytics & Performance Tracking</li>
+      </ul>
+
+    </div>
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+ /* ============================================
+   ABOUT SECTION (Modern Theme Version)
+============================================ */
+
+#about {
+    background: var(--light-color);
+    padding: 100px 0;
+    position: relative;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* HEADING */
+#about h2 {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* INTRO TEXT */
+.intro-text {
+    max-width: 850px;
+    margin: 0 auto 50px auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    text-align: center;
+}
+
+/* DESCRIPTION CARD */
+.description-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    color: #555;
+    line-height: 1.8;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.description-card h3 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.description-card p {
+    margin-bottom: 15px;
+}
+
+/* HOVER EFFECT */
+.description-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* OPTIONAL GLASS EFFECT VERSION */
+/* Uncomment if you want glass effect */
+/*
+.description-card {
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+}
+*/
+
+/* ANIMATION */
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    #about h2 {
+        font-size: 28px;
+    }
+
+    .intro-text {
+        font-size: 16px;
+    }
+
+    .description-card {
+        padding: 25px;
+    }
+}
+
+</style>
+
+<!-- JS for fade-in on scroll -->
+<script>
+  window.addEventListener('scroll', function() {
+    const fadeElements = document.querySelectorAll('.fade');
+    fadeElements.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if(rect.top < window.innerHeight - 100) {
+        el.classList.add('visible');
+      }
+    });
+  });
+</script>
+
+
+<!-- 3 CURRICULUM -->
+<section id="curriculum" class="fade">
+  <h2>Course Curriculum</h2>
+  <div class="grid">
+
+    <!-- Module 1 -->
+    <div class="card">
+      <h3 class="card-title">Module 1: Fundamentals of BIM</h3>
+      <p><strong>Duration:</strong> 10 Hours</p>
+      <ul class="card-content">
+        <li>Introduction to BIM Concepts and Evolution</li>
+        <li>Difference Between CAD and BIM</li>
+        <li>BIM Dimensions (3D, 4D, 5D, 6D, 7D)</li>
+        <li>BIM Project Lifecycle</li>
+        <li>Roles and Responsibilities in a BIM Project</li>
+        <li>BIM Use Cases Across Design, Construction & Facility Management</li>
+      </ul>
+    </div>
+
+    <!-- Module 2 -->
+    <div class="card">
+      <h3 class="card-title">Module 2: BIM Tools and Software</h3>
+      <p><strong>Duration:</strong> 80 Hours</p>
+      <ul class="card-content">
+        <li><strong>AutoCAD – 2D Drafting:</strong> Drafting standards, layers, plans, sections, elevations, MEP drawings, plotting</li>
+        <li><strong>Revit Architecture:</strong> Project setup, walls, floors, roofs, massing, schedules, documentation</li>
+        <li><strong>Revit Structure:</strong> Grids, beams, slabs, foundations, reinforcement & steel detailing</li>
+        <li><strong>Revit MEP:</strong> HVAC, electrical layouts, plumbing & fire-fighting systems</li>
+        <li><strong>Navisworks:</strong> Clash detection, 4D simulation, coordination workflows</li>
+        <li><strong>Enscape:</strong> Real-time rendering, lighting, walkthroughs & VR presentations</li>
+      </ul>
+    </div>
+
+    <!-- Module 3 -->
+    <div class="card">
+      <h3 class="card-title">Module 3: BIM Process and Workflow</h3>
+      <p><strong>Duration:</strong> 20 Hours</p>
+      <ul class="card-content">
+        <li>BIM Execution Plan (BEP)</li>
+        <li>Model Coordination Workflows</li>
+        <li>Data Exchange & Interoperability</li>
+        <li>Common Data Environment (CDE)</li>
+        <li>Model Versioning & Collaboration</li>
+        <li>BIM in Design Development & Construction Stages</li>
+      </ul>
+    </div>
+
+    <!-- Module 4 -->
+    <div class="card">
+      <h3 class="card-title">Module 4: LOD & LOIN</h3>
+      <p><strong>Duration:</strong> 20 Hours</p>
+      <ul class="card-content">
+        <li>Understanding LOD 100–500</li>
+        <li>Application of LOD in Project Stages</li>
+        <li>Level of Information Need (LOIN) as per ISO Standards</li>
+        <li>Model Accuracy vs Project Requirements</li>
+        <li>Deliverables & Model Responsibility Matrix</li>
+      </ul>
+    </div>
+
+    <!-- Module 5 -->
+    <div class="card">
+      <h3 class="card-title">Module 5: BIM Standards and Guidelines</h3>
+      <p><strong>Duration:</strong> 10 Hours</p>
+      <ul class="card-content">
+        <li>International BIM Standards Overview</li>
+        <li>ISO 19650 Framework</li>
+        <li>National BIM Guidelines</li>
+        <li>Naming Conventions & Data Standards</li>
+        <li>Quality Control & Model Audits</li>
+        <li>BIM Documentation & Compliance</li>
+      </ul>
+    </div>
+
+    <!-- Module 6 -->
+    <div class="card">
+      <h3 class="card-title">Module 6: BIM Collaboration and Coordination</h3>
+      <p><strong>Duration:</strong> 10 Hours</p>
+      <ul class="card-content">
+        <li>Multidisciplinary Coordination Strategies</li>
+        <li>Clash Resolution & Coordination Workflows</li>
+        <li>Client, Consultant & Contractor Collaboration</li>
+        <li>BIM Coordination Meetings Simulation</li>
+        <li>Issue Tracking & Reporting</li>
+        <li>BIM Handover & As-Built Models</li>
+      </ul>
+    </div>
+
+    <!-- Live Projects -->
+    <div class="card">
+      <h3 class="card-title">Live Projects & Practical Training</h3>
+      <p><strong>Duration:</strong> 20 Hours</p>
+      <ul class="card-content">
+        <li>Residential BIM Project (Architecture + Structure + MEP)</li>
+        <li>Commercial Building BIM Project</li>
+        <li>Clash Detection & Coordination Reports</li>
+        <li>4D Simulation & Construction Sequencing</li>
+        <li>BIM Visualization & Walkthrough Presentation</li>
+        <li>Industry-Style Deliverables & Documentation</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+<!-- CSS -->
+<style>
+  /* ============================================
+   CURRICULUM SECTION (Modern Theme)
+============================================ */
+
+#curriculum {
+    padding: 100px 0;
+    background: var(--light-color);
+    text-align: center;
+}
+
+/* HEADING */
+#curriculum h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+}
+
+/* GRID */
+#curriculum .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CARD */
+#curriculum .card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    text-align: left;
+}
+
+#curriculum .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* CARD TITLE */
+#curriculum .card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+/* ACCORDION LIST */
+#curriculum .card ul {
+    list-style: none;
+    padding: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+}
+
+#curriculum .card.active ul {
+    max-height: 1000px;
+    margin-top: 15px;
+}
+
+/* LIST ITEMS */
+#curriculum .card li {
+    margin-bottom: 10px;
+    color: #555;
+    font-size: 15px;
+    position: relative;
+    padding-left: 22px;
+}
+
+#curriculum .card li::before {
+    content: "➜";
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* OPTIONAL TOP ACCENT LINE */
+#curriculum .card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    #curriculum h2 {
+        font-size: 28px;
+    }
+
+    #curriculum .card {
+        padding: 20px;
+    }
+}
+
+</style>
+
+<!-- JS -->
+<script>
+  // Expand/collapse card on click
+  const cards = document.querySelectorAll('.card');
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      card.classList.toggle('active');
+    });
+  });
+
+  // Optional: fade-in animation on scroll
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.card').forEach(card => observer.observe(card));
+</script>
+
+
+<!-- 4 SCHEDULE -->
+
+
+<section id="schedule" class="fade">
+  <div class="container">
+    <h2>Batch Schedule</h2>
+
+    <!-- Table for Desktop -->
+    <div class="table-responsive">
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th>Track</th>
+            <th>Regular</th>
+            <th>Weekend</th>
+            <th>Fast Track</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Duration</td>
+            <td><span class="badge regular">3 Months</span></td>
+            <td><span class="badge weekend">4 Months</span></td>
+            <td><span class="badge fasttrack">45 Days</span></td>
+          </tr>
+          <tr>
+            <td>Hours</td>
+            <td>2 hrs/day</td>
+            <td>3 hrs/day</td>
+            <td>6 hrs/day</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Cards for Mobile -->
+    <div class="cards-container">
+      <div class="schedule-card">
+        <h3>Regular Track</h3>
+        <p><strong>Duration:</strong> 3 Months</p>
+        <p><strong>Hours:</strong> 2 hrs/day</p>
+      </div>
+      <div class="schedule-card">
+        <h3>Weekend Track</h3>
+        <p><strong>Duration:</strong> 4 Months</p>
+        <p><strong>Hours:</strong> 3 hrs/day</p>
+      </div>
+      <div class="schedule-card">
+        <h3>Fast Track</h3>
+        <p><strong>Duration:</strong> 45 Days</p>
+        <p><strong>Hours:</strong> 6 hrs/day</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+  /* ============================================
+   SCHEDULE SECTION (Modern Theme)
+============================================ */
+
+#schedule {
+    padding: 100px 0;
+    background: var(--light-color);
+}
+
+/* HEADING */
+#schedule h2 {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* TABLE WRAPPER */
+.table-responsive {
+    overflow-x: auto;
+    margin-bottom: 40px;
+}
+
+/* TABLE */
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 18px 20px;
+    font-size: 15px;
+}
+
+/* TABLE HEADER */
+.schedule-table thead {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white);
+    font-size: 16px;
+}
+
+/* ROW STYLING */
+.schedule-table tbody tr:nth-child(even) {
+    background-color: #f5f7fb;
+}
+
+.schedule-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.schedule-table tbody tr:hover {
+    background-color: #eef2ff;
+    transform: scale(1.01);
+}
+
+/* BADGES */
+.badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.regular {
+    background: var(--primary-color);
+}
+
+.weekend {
+    background: var(--secondary-color);
+}
+
+.fasttrack {
+    background: #ff9800;
+}
+
+/* MOBILE CARDS */
+.cards-container {
+    display: none;
+    gap: 25px;
+}
+
+.schedule-card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.schedule-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+.schedule-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* ANIMATION */
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    #schedule h2 {
+        font-size: 28px;
+    }
+
+    .schedule-table {
+        display: none;
+    }
+
+    .cards-container {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+</style>
+
+<!-- JS for fade-in on scroll -->
+<script>
+  window.addEventListener('scroll', function() {
+    const fadeElements = document.querySelectorAll('.fade');
+    fadeElements.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if(rect.top < window.innerHeight - 100) {
+        el.classList.add('visible');
+      }
+    });
+  });
+</script>
+
+
+<!-- 5 TOOLS -->
+
+<section id="program-details" class="fade">
+  <h2 class="section-title">Program Highlights</h2>
+
+  <div class="program-container">
+
+    <!-- Outcomes -->
+    <div class="program-card reveal">
+      <h3><i class="fas fa-star"></i> Outcomes of the Program</h3>
+      <ul>
+        <li><span class="icon"><i class="fas fa-check"></i></span> Develop BIM-ready project models</li>
+        <li><span class="icon"><i class="fas fa-check"></i></span> Perform clash detection & coordination</li>
+        <li><span class="icon"><i class="fas fa-check"></i></span> Apply LOD & LOIN in real projects</li>
+        <li><span class="icon"><i class="fas fa-check"></i></span> Create 4D construction simulations</li>
+        <li><span class="icon"><i class="fas fa-check"></i></span> Generate professional BIM documentation</li>
+        <li><span class="icon"><i class="fas fa-check"></i></span> Deliver industry-ready project presentations</li>
+      </ul>
+    </div>
+
+    <!-- Career Roles -->
+    <div class="program-card reveal">
+      <h3><i class="fas fa-briefcase"></i> Career Roles After Completion</h3>
+      <ul>
+        <li><span class="icon"><i class="fas fa-arrow-right"></i></span> BIM Modeler (Architecture / Structure / MEP)</li>
+        <li><span class="icon"><i class="fas fa-arrow-right"></i></span> BIM Coordinator</li>
+        <li><span class="icon"><i class="fas fa-arrow-right"></i></span> BIM Engineer</li>
+        <li><span class="icon"><i class="fas fa-arrow-right"></i></span> BIM Design Consultant</li>
+        <li><span class="icon"><i class="fas fa-arrow-right"></i></span> 4D / 5D BIM Planner</li>
+        <li><span class="icon"><i class="fas fa-arrow-right"></i></span> Freelance BIM Specialist</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<style>
+#program-details {
+  padding: 110px 20px;
+  background: linear-gradient(135deg, #f4f7ff, #ffffff);
+  text-align: center;
+}
+
+.section-title {
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 700;
+  margin-bottom: 75px;
+  color: #1e2a38;
+  position: relative;
+  letter-spacing: 0.6px;
+}
+
+.section-title::after {
+  content: "";
+  width: 90px;
+  height: 3px;
+  background: linear-gradient(to right, #0d6efd, #4f8dfd);
+  display: block;
+  margin: 20px auto 0;
+  border-radius: 50px;
+}
+
+.program-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.program-card {
+  flex: 1 1 460px;
+  max-width: 540px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+  transition: all 0.35s ease;
+  text-align: left;
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+.program-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+}
+
+.program-card h3 {
+  margin-bottom: 28px;
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 600;
+  color: #1e2a38;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.program-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.program-card li {
+  margin-bottom: 20px;
+  font-size: clamp(15px, 1.2vw, 17px);
+  line-height: 1.7;
+  color: #4a5568;
+  display: flex;
+  align-items: flex-start;
+}
+
+.program-card .icon {
+  width: 34px;
+  height: 34px;
+  background: linear-gradient(135deg, #0d6efd, #3b82f6);
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  margin-right: 16px;
+  flex-shrink: 0;
+  box-shadow: 0 5px 15px rgba(13, 110, 253, 0.25);
+}
+
+/* Scroll Reveal Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .program-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .program-card {
+    padding: 30px;
+  }
+}
+</style>
+
+<script>
+function revealOnScroll() {
+  const reveals = document.querySelectorAll('.reveal');
+
+  reveals.forEach((element) => {
+    const windowHeight = window.innerHeight;
+    const elementTop = element.getBoundingClientRect().top;
+    const revealPoint = 120;
+
+    if (elementTop < windowHeight - revealPoint) {
+      element.classList.add('active');
+    }
+  });
+}
+
+window.addEventListener('scroll', revealOnScroll);
+window.addEventListener('load', revealOnScroll);
+</script>
+
+<!-- 6 TESTIMONIALS -->
+<!-- Testimonial Section -->
+<section id="testimonials" class="testimonials">
+  <div class="container">
+    <h2>What Our Students Say</h2>
+    <div class="testimonial-slider">
+
+      <!-- Testimonial Card 1 -->
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Student 1">
+        <p>"The Master Certificate in Building Information Modeling (BIM) at Certed Technologies helped me gain practical expertise in Revit Architecture, Structure, and MEP. Working on real residential and commercial BIM projects gave me industry-level confidence."</p>
+        <h4>Rahul Sharma</h4>
+        <span>BIM Modeler</span>
+      </div>
+
+      <!-- Testimonial Card 2 -->
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Student 2">
+        <p>"The training covered complete BIM workflows including clash detection in Navisworks and 4D simulation. The hands-on live projects and coordination sessions prepared me for real construction industry challenges."</p>
+        <h4>Priya Singh</h4>
+        <span>BIM Coordinator</span>
+      </div>
+
+      <!-- Testimonial Card 3 -->
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/men/50.jpg" alt="Student 3">
+        <p>"Understanding LOD, LOIN, ISO 19650 standards, and BIM documentation standards during the course helped me secure a role as a BIM Engineer. The practical exposure truly made the difference."</p>
+        <h4>Ankit Verma</h4>
+        <span>BIM Engineer</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+/* ================================
+   Testimonials Section
+================================ */
+
+.testimonials {
+  padding: 80px 20px;
+  background-color: #f8f9fa;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #333;
+}
+
+/* ================================
+   Slider
+================================ */
+
+.testimonial-slider {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+
+  /* Hide scrollbar (Firefox, IE, Edge) */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar (Chrome, Safari, Opera) */
+.testimonial-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* ================================
+   Testimonial Card
+================================ */
+
+.testimonial-card {
+  background-color: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  min-width: 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.testimonial-card p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.testimonial-card h4 {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.testimonial-card span {
+  color: #f39c12;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+</style>
+<!-- Contact Section -->
+<section class="contact-section" id="contact">
+  <div class="container contact-grid">
+
+    <!-- Left Side - Contact Form -->
+    <div class="contact-card">
+      <h2>Get in Touch</h2>
+      <p>Speak with our course advisors and start your Data Science journey today.</p>
+
+      <form action="submit_form.php" method="POST">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Full Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+          <input type="text" name="subject" placeholder="Course Interested In" required>
+        </div>
+        <div class="form-group">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Request Callback</button>
+      </form>
+    </div>
+
+    <!-- Right Side - Contact Info -->
+    <div class="info-card">
+      <h3>Contact Information</h3>
+      <p><strong>Email:</strong> info@certedtechnologies.com</p>
+      <p><strong>Phone:</strong> +91 9876543210</p>
+      <p><strong>Location:</strong> Near Sector 15 Metro Station, Noida</p>
+
+      <h4>Nearby Areas We Serve</h4>
+      <p>
+        Sector 2, 12, 15, 16, 18, 31, 61, 62, 63, Greater Noida (Naya Bans,
+        Sector 10, Sector 6), Noida City Center, Noida Extension and more.
+      </p>
+
+      <p class="highlight">
+        Even 10–15 minutes of extra travel can give you the best industry-ready training
+        worth your investment.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Professional Footer -->
+<footer class="main-footer">
+  <div class="container footer-grid">
+
+    <!-- Students Zone -->
+    <div>
+      <h4>Students Zone</h4>
+      <ul>
+        <li>Blog</li>
+        <li>Tutorials</li>
+        <li>Video Reviews</li>
+        <li>Interview Questions</li>
+        <li>Placed Students List</li>
+      </ul>
+    </div>
+
+    <!-- Company -->
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li>About Us</li>
+        <li>Services</li>
+        <li>Branches</li>
+        <li>Corporate Training</li>
+        <li>Hire Talent</li>
+        <li>Careers</li>
+      </ul>
+    </div>
+
+    <!-- Top Courses -->
+    <div>
+      <h4>Top Online Courses</h4>
+      <ul>
+        <li>Data Science Training</li>
+        <li>Python Training</li>
+        <li>Machine Learning</li>
+        <li>Artificial Intelligence</li>
+        <li>AWS Training</li>
+        <li>DevOps Training</li>
+      </ul>
+    </div>
+
+    <!-- Policies -->
+    <div>
+      <h4>Legal & Policies</h4>
+      <ul>
+        <li>Terms & Conditions</li>
+        <li>Privacy Policy</li>
+        <li>Refund Policy</li>
+        <li>Cookie Policy</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Certed Technologies | All Rights Reserved
+  </div>
+</footer>
+
+
+<style>
+
+/* =====================================
+   Contact Section
+===================================== */
+
+.contact-section {
+  padding: 90px 20px;
+  background: #f4f7fc;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Contact & Info Cards */
+
+.contact-card,
+.info-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.contact-card p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* =====================================
+   Form Styles
+===================================== */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 0.95rem;
+  transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+}
+
+/* Button */
+
+.btn-primary {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: #fff;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.3);
+}
+
+/* =====================================
+   Info Card
+===================================== */
+
+.info-card h3 {
+  margin-bottom: 15px;
+}
+
+.info-card p {
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.info-card .highlight {
+  background: #eef5ff;
+  padding: 15px;
+  border-left: 4px solid #007bff;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+/* =====================================
+   Footer Section
+===================================== */
+
+.main-footer {
+  background: #111827;
+  color: #fff;
+  padding: 70px 20px 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-grid h4 {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.footer-grid ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-grid ul li {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #ccc;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.footer-grid ul li:hover {
+  color: #fff;
+  transform: translateX(5px);
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* =====================================
+   Responsive Design
+===================================== */
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>

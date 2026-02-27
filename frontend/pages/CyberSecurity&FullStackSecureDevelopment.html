@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certed Technologies |Cyber Security & Full Stack Secure Development</i> Training in Noida</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================
+   ROOT VARIABLES
+============================================ */
+:root {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+    --dark-color: #212529;
+    --light-color: #f8f9fa;
+    --white: #ffffff;
+}
+
+/* ============================================
+   GLOBAL
+============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--light-color);
+    color: #333;
+    overflow-x: hidden;
+}
+
+section {
+    padding: 100px 0;
+}
+
+/* ============================================
+   NAVBAR STYLE
+============================================ */
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: var(--white);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 15px 60px;
+    z-index: 1000;
+
+    /* ADD THIS */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* Nav Links Container */
+nav {
+    margin-left: auto;   /* Push nav to right */
+}
+
+/* Nav Links */
+nav a {
+    margin-left: 20px;
+    font-weight: 500;
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+/* ============================================
+   HERO SECTION
+============================================ */
+#home {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    text-align: center;
+    padding-top: 120px;
+}
+
+#home h2 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.hero-btn {
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: var(--white);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ============================================
+   CARDS (Modern Bootstrap Style)
+============================================ */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    background: var(--white);
+    padding: 30px;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,0.2);
+}
+
+/* ============================================
+   TABLE
+============================================ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ============================================
+   TESTIMONIAL CARD
+============================================ */
+.testimonial {
+    background: var(--light-color);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: none;
+}
+
+.testimonial.active {
+    display: block;
+}
+
+/* ============================================
+   FORM STYLE
+============================================ */
+form {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(102,126,234,0.2);
+    outline: none;
+}
+
+form button {
+    background: var(--primary-color);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   FOOTER
+============================================ */
+footer {
+    background: var(--dark-color);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* ============================================
+   ANIMATION
+============================================ */
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ============================================
+   RESPONSIVE
+============================================ */
+@media(max-width:768px){
+    header{
+        padding: 15px 20px;
+    }
+
+    #home h2{
+        font-size: 32px;
+    }
+}
+
+</style>
+
+ 
+</head>
+
+<body>
+
+<header>
+<h1>Certed Technologies</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#curriculum">Curriculum</a>
+<a href="#schedule">Schedule</a>
+<a href="#tools">Tools</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- 1 HOME -->
+<!-- CORPORATE HERO SECTION -->
+<section class="corporate-hero">
+    <div class="hero-wrapper">
+
+        <!-- LEFT CONTENT -->
+        <div class="hero-left">
+
+            <span class="badge">Top Rated Cyber Security & Full Stack Secure Development in Noida</span>
+
+            <h1>
+                Cyber Security & Full Stack Secure Development Training in Noida with 
+                <span>Real-Time Projects & Placement Support</span>
+            </h1>
+
+            <div class="rating-box">
+                ⭐ 1960+ Ratings | <strong>4.9/5</strong> Student Satisfaction
+            </div>
+
+            <p>
+                <p>
+                 Our Cyber Security & Full Stack Secure Development training in Noida provides industry-focused learning 
+                 designed to help students secure, develop, and deploy robust with advanced security practices. 
+                 The course combines secure frontend and backend development, ethical hacking fundamentals, vulnerability assessment, 
+                 secure coding standards, and real-time industry projects to enhance data protection, system security, scalability, 
+                 and job readiness for modern cybersecurity and software development roles.
+</p>
+            </p>
+
+            <ul class="hero-features">
+                <li>✔ Real-Time Industry Projects</li>
+                <li>✔ Industry Expert Trainers</li>
+                <li>✔ 100% Placement Assistance</li>
+                <li>✔ Certification + Internship Support</li>
+            </ul>
+
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary">Enroll Now</a>
+                <a href="#" class="btn-outline">Download Brochure</a>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE IMAGE + FORM -->
+        <div class="hero-right">
+
+            <div class="form-card">
+                <h3>Book Free Demo Class</h3>
+
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+                <input type="tel" placeholder="Phone Number">
+                
+                <button class="form-btn">Register Now</button>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://www.sirtbhopal.ac.in/assets/images/blogs/top-reasons-to-pursue-a-career-in-cyber-security.webp" alt="full stack cloud computing">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<style>
+  /* ============================================
+   CORPORATE HERO (Modern Gradient Style)
+============================================ */
+
+.corporate-hero {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    padding: 120px 0 100px 0;
+    position: relative;
+    overflow: hidden;
+    color: var(--white);
+}
+
+.corporate-hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top right, rgba(255,255,255,0.08), transparent 60%);
+    top: 0;
+    left: 0;
+}
+
+/* WRAPPER */
+.hero-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
+}
+
+/* LEFT SIDE */
+.hero-left {
+    flex: 1;
+    min-width: 320px;
+}
+
+.badge {
+    background: var(--warning-color, #ffc107);
+    color: #000;
+    padding: 6px 18px;
+    font-size: 13px;
+    border-radius: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.hero-left h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-left h1 span {
+    background: linear-gradient(135deg, #ffffff, #dbeafe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.rating-box {
+    background: rgba(255,255,255,0.15);
+    padding: 10px 20px;
+    border-radius: 30px;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 14px;
+    backdrop-filter: blur(10px);
+}
+
+.hero-left p {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: rgba(255,255,255,0.85);
+}
+
+/* FEATURES */
+.hero-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.hero-features li {
+    margin-bottom: 10px;
+    font-size: 16px;
+    position: relative;
+    padding-left: 22px;
+}
+
+.hero-features li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #00ffcc;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+.hero-buttons a {
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    margin-right: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: var(--white);
+    color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.btn-outline {
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* RIGHT SIDE */
+.hero-right {
+    flex: 1;
+    min-width: 320px;
+    position: relative;
+}
+
+/* FORM CARD */
+.form-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    color: #333;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.form-card:hover {
+    transform: translateY(-5px);
+}
+
+.form-card h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.form-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.form-card input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(102,126,234,0.2);
+    outline: none;
+}
+
+.form-btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-btn:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* HERO IMAGE */
+.hero-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .hero-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-left h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons a {
+        margin-bottom: 10px;
+    }
+}
+
+</style>
+
+
+
+
+<!-- 2 ABOUT -->
+
+<section id="about" class="fade">
+  <div class="container">
+    <h2>Cyber Security & Full Stack Secure Development</h2>
+    <p class="intro-text">
+      Our Cyber Security & Full Stack Security Engineering program is designed by industry experts,
+       covering Ethical Hacking, Network Security, Linux Security, Cloud Security (AWS & Azure), Security Operations (SOC),
+        SIEM tools, Docker & Kubernetes Security, CI/CD Security, Terraform, Jenkins, Git, and Infrastructure as Code (IaC) Security.
+    </p>
+
+    <!-- Full Description Card -->
+    <div class="description-card">
+      <h3> Our Cyber Security & Full Stack Security Engineering Training in noida</h3>
+      <p>
+        Certed Technologies Solutions provides the best  Our Cyber Security & Full Stack Security  Engineering training in noida. In the trending job market, 69% of employers are searching for Cyber Security & Full Stack Security Engineering, but ventures can hire only 23% of certified candidates due to lack of skills. Teaching Full Stack Cloud & DevOps Engineering is not bookish; it requires out-of-the-box analysis and daily research.
+      </p>
+      <p>
+        Our experienced industry experts train learners and communicate the  value creation for employment. 95% of employers require data-savvy employees with brilliant security skills.
+      </p>
+      <p>
+        Our Cyber Security & Full Stack Security course covers skill-based training, empowering students to become preferred aspirants for employers. We generate specialists capable of solving real-world business challenges.
+      </p>
+      <p>
+        certed technologies is a well-established institute in Noida delivering industry-standard training with real-time projects. Students can opt for weekday or weekend classes, fast-track programs, or one-to-one training.
+      </p>
+      <p>
+        Major topics covered include Ethical Hacking fundamentals, Advanced Network Security,
+         Linux Security & Hardening, Web Application Security (OWASP Top 10), Penetration Testing,
+          Vulnerability Assessment, Malware Analysis basics, and Cryptography fundamentals.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+ /* ============================================
+   ABOUT SECTION (Modern Theme Version)
+============================================ */
+
+#about {
+    background: var(--light-color);
+    padding: 100px 0;
+    position: relative;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* HEADING */
+#about h2 {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* INTRO TEXT */
+.intro-text {
+    max-width: 850px;
+    margin: 0 auto 50px auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    text-align: center;
+}
+
+/* DESCRIPTION CARD */
+.description-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    color: #555;
+    line-height: 1.8;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.description-card h3 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.description-card p {
+    margin-bottom: 15px;
+}
+
+/* HOVER EFFECT */
+.description-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* OPTIONAL GLASS EFFECT VERSION */
+/* Uncomment if you want glass effect */
+/*
+.description-card {
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+}
+*/
+
+/* ANIMATION */
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    #about h2 {
+        font-size: 28px;
+    }
+
+    .intro-text {
+        font-size: 16px;
+    }
+
+    .description-card {
+        padding: 25px;
+    }
+}
+
+</style>
+
+<!-- JS for fade-in on scroll -->
+<script>
+  window.addEventListener('scroll', function() {
+    const fadeElements = document.querySelectorAll('.fade');
+    fadeElements.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if(rect.top < window.innerHeight - 100) {
+        el.classList.add('visible');
+      }
+    });
+  });
+</script>
+
+
+<!-- 3 CURRICULUM -->
+<section id="curriculum" class="fade">
+  <h2>Course Curriculum</h2>
+  <div class="grid">
+    
+    <!-- Cyber Security Fundamentals -->
+    <div class="card">
+      <h3 class="card-title">Cyber Security & Networking Fundamentals</h3>
+      <ul class="card-content">
+        <li>Introduction to Cyber Security & Threat Landscape</li>
+        <li>Linux Security & System Hardening</li>
+        <li>Networking Fundamentals (TCP/IP, DNS, HTTP, SSH, Firewalls)</li>
+        <li>OSI Model & Packet Analysis</li>
+        <li>Cryptography Basics (Hashing, Encryption, SSL/TLS)</li>
+        <li>Security Best Practices & Risk Management</li>
+      </ul>
+    </div>
+
+    <!-- Ethical Hacking -->
+    <div class="card">
+      <h3 class="card-title">Ethical Hacking & Penetration Testing</h3>
+      <ul class="card-content">
+        <li>Footprinting & Reconnaissance</li>
+        <li>Vulnerability Assessment</li>
+        <li>Web Application Security (OWASP Top 10)</li>
+        <li>SQL Injection, XSS & CSRF Attacks</li>
+        <li>Password Cracking & Brute Force Techniques</li>
+        <li>Penetration Testing Methodology</li>
+      </ul>
+    </div>
+
+    <!-- Web & Full Stack Security -->
+    <div class="card">
+      <h3 class="card-title">Full Stack Application Security</h3>
+      <ul class="card-content">
+        <li>Secure Frontend Development Practices</li>
+        <li>Backend Security (Node.js Security Best Practices)</li>
+        <li>Authentication & Authorization (JWT, OAuth, RBAC)</li>
+        <li>Secure REST API Development</li>
+        <li>Input Validation & Data Sanitization</li>
+        <li>Secure Database Configuration</li>
+      </ul>
+    </div>
+
+    <!-- Cloud & DevSecOps -->
+    <div class="card">
+      <h3 class="card-title">Cloud Security & DevSecOps</h3>
+      <ul class="card-content">
+        <li>AWS & Azure Security Fundamentals</li>
+        <li>IAM & Access Control Management</li>
+        <li>Docker & Kubernetes Security</li>
+        <li>CI/CD Pipeline Security</li>
+        <li>Infrastructure as Code Security (Terraform)</li>
+        <li>Secrets & Key Management</li>
+      </ul>
+    </div>
+
+    <!-- Security Operations -->
+    <div class="card">
+      <h3 class="card-title">Security Operations & Monitoring</h3>
+      <ul class="card-content">
+        <li>Security Operations Center (SOC) Overview</li>
+        <li>SIEM Tools & Log Analysis</li>
+        <li>Incident Response & Forensics Basics</li>
+        <li>Threat Intelligence & Threat Hunting</li>
+        <li>Monitoring & Alerting Strategies</li>
+        <li>Compliance & Security Standards</li>
+      </ul>
+    </div>
+
+    <!-- Capstone Projects -->
+    <div class="card">
+      <h3 class="card-title">Capstone Security Projects</h3>
+      <ul class="card-content">
+        <li>Complete Web Application Penetration Testing</li>
+        <li>Securing a Full Stack Application (End-to-End)</li>
+        <li>Cloud Infrastructure Security Implementation</li>
+        <li>DevSecOps Pipeline Implementation</li>
+        <li>Real-World Cyber Attack Simulation Project</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+  /* ============================================
+   CURRICULUM SECTION (Modern Theme)
+============================================ */
+
+#curriculum {
+    padding: 100px 0;
+    background: var(--light-color);
+    text-align: center;
+}
+
+/* HEADING */
+#curriculum h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+}
+
+/* GRID */
+#curriculum .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CARD */
+#curriculum .card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    text-align: left;
+}
+
+#curriculum .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* CARD TITLE */
+#curriculum .card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+/* ACCORDION LIST */
+#curriculum .card ul {
+    list-style: none;
+    padding: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+}
+
+#curriculum .card.active ul {
+    max-height: 1000px;
+    margin-top: 15px;
+}
+
+/* LIST ITEMS */
+#curriculum .card li {
+    margin-bottom: 10px;
+    color: #555;
+    font-size: 15px;
+    position: relative;
+    padding-left: 22px;
+}
+
+#curriculum .card li::before {
+    content: "➜";
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* OPTIONAL TOP ACCENT LINE */
+#curriculum .card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    #curriculum h2 {
+        font-size: 28px;
+    }
+
+    #curriculum .card {
+        padding: 20px;
+    }
+}
+
+</style>
+
+<!-- JS -->
+<script>
+  // Expand/collapse card on click
+  const cards = document.querySelectorAll('.card');
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      card.classList.toggle('active');
+    });
+  });
+
+  // Optional: fade-in animation on scroll
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.card').forEach(card => observer.observe(card));
+</script>
+
+
+<!-- 4 SCHEDULE -->
+
+
+<section id="schedule" class="fade">
+  <div class="container">
+    <h2>Batch Schedule</h2>
+
+    <!-- Table for Desktop -->
+    <div class="table-responsive">
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th>Track</th>
+            <th>Regular</th>
+            <th>Weekend</th>
+            <th>Fast Track</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Duration</td>
+            <td><span class="badge regular">3 Months</span></td>
+            <td><span class="badge weekend">4 Months</span></td>
+            <td><span class="badge fasttrack">45 Days</span></td>
+          </tr>
+          <tr>
+            <td>Hours</td>
+            <td>2 hrs/day</td>
+            <td>3 hrs/day</td>
+            <td>6 hrs/day</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Cards for Mobile -->
+    <div class="cards-container">
+      <div class="schedule-card">
+        <h3>Regular Track</h3>
+        <p><strong>Duration:</strong> 3 Months</p>
+        <p><strong>Hours:</strong> 2 hrs/day</p>
+      </div>
+      <div class="schedule-card">
+        <h3>Weekend Track</h3>
+        <p><strong>Duration:</strong> 4 Months</p>
+        <p><strong>Hours:</strong> 3 hrs/day</p>
+      </div>
+      <div class="schedule-card">
+        <h3>Fast Track</h3>
+        <p><strong>Duration:</strong> 45 Days</p>
+        <p><strong>Hours:</strong> 6 hrs/day</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+  /* ============================================
+   SCHEDULE SECTION (Modern Theme)
+============================================ */
+
+#schedule {
+    padding: 100px 0;
+    background: var(--light-color);
+}
+
+/* HEADING */
+#schedule h2 {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* TABLE WRAPPER */
+.table-responsive {
+    overflow-x: auto;
+    margin-bottom: 40px;
+}
+
+/* TABLE */
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 18px 20px;
+    font-size: 15px;
+}
+
+/* TABLE HEADER */
+.schedule-table thead {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white);
+    font-size: 16px;
+}
+
+/* ROW STYLING */
+.schedule-table tbody tr:nth-child(even) {
+    background-color: #f5f7fb;
+}
+
+.schedule-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.schedule-table tbody tr:hover {
+    background-color: #eef2ff;
+    transform: scale(1.01);
+}
+
+/* BADGES */
+.badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.regular {
+    background: var(--primary-color);
+}
+
+.weekend {
+    background: var(--secondary-color);
+}
+
+.fasttrack {
+    background: #ff9800;
+}
+
+/* MOBILE CARDS */
+.cards-container {
+    display: none;
+    gap: 25px;
+}
+
+.schedule-card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.schedule-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+.schedule-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* ANIMATION */
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    #schedule h2 {
+        font-size: 28px;
+    }
+
+    .schedule-table {
+        display: none;
+    }
+
+    .cards-container {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+</style>
+
+<!-- JS for fade-in on scroll -->
+<script>
+  window.addEventListener('scroll', function() {
+    const fadeElements = document.querySelectorAll('.fade');
+    fadeElements.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if(rect.top < window.innerHeight - 100) {
+        el.classList.add('visible');
+      }
+    });
+  });
+</script>
+
+
+<!-- 5 TOOLS -->
+<section id="tools" class="fade">
+  <h2>Tools & Technologies</h2>
+  <div class="tools">
+
+    <!-- Operating Systems & Platforms -->
+    <img src="https://cdn-icons-png.flaticon.com/512/6124/6124995.png" alt="Linux" title="Linux Security & Hardening">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968342.png" alt="Kali Linux" title="Kali Linux">
+    <img src="https://cdn-icons-png.flaticon.com/512/873/873120.png" alt="AWS Security" title="AWS Cloud Security">
+    <img src="https://cdn-icons-png.flaticon.com/512/873/873107.png" alt="Azure Security" title="Azure Cloud Security">
+
+    <!-- Ethical Hacking & Testing Tools -->
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Metasploit" title="Metasploit Framework">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png" alt="Wireshark" title="Wireshark">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968332.png" alt="Nmap" title="Nmap">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968339.png" alt="Burp Suite" title="Burp Suite">
+
+    <!-- Web & API Security -->
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968349.png" alt="OWASP" title="OWASP Top 10">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968523.png" alt="Postman" title="API Security Testing (Postman)">
+    <img src="https://cdn-icons-png.flaticon.com/512/919/919836.png" alt="JWT" title="JWT Authentication Security">
+
+    <!-- DevSecOps & Container Security -->
+    <img src="https://cdn-icons-png.flaticon.com/512/919/919853.png" alt="Docker Security" title="Docker Security">
+    <img src="https://cdn-icons-png.flaticon.com/512/919/919836.png" alt="Kubernetes Security" title="Kubernetes Security">
+    <img src="https://cdn-icons-png.flaticon.com/512/919/919831.png" alt="Terraform Security" title="Infrastructure as Code Security">
+    <img src="https://cdn-icons-png.flaticon.com/512/919/919847.png" alt="Jenkins Security" title="CI/CD Security">
+
+    <!-- Monitoring & SOC -->
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="SIEM" title="SIEM Tools">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png" alt="Threat Intelligence" title="Threat Intelligence">
+
+  </div>
+</section>
+<!-- CSS -->
+<style>
+  /* ============================================
+   TOOLS SECTION (Modern Theme)
+============================================ */
+
+#tools {
+    padding: 100px 0;
+    background: var(--white);
+    text-align: center;
+}
+
+/* HEADING */
+#tools h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* TOOLS GRID */
+#tools .tools {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 35px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* TOOL CARD STYLE */
+#tools .tools img {
+    width: 70px;
+    height: 70px;
+    padding: 15px;
+    background: var(--light-color);
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* HOVER EFFECT */
+#tools .tools img:hover {
+    transform: translateY(-8px) scale(1.1);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+/* OPTIONAL: WHITE ICON EFFECT ON HOVER */
+#tools .tools img:hover {
+    filter: brightness(0) invert(1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    #tools h2 {
+        font-size: 28px;
+    }
+
+    #tools .tools {
+        gap: 25px;
+    }
+
+    #tools .tools img {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+</style>
+
+
+<!-- 6 TESTIMONIALS -->
+
+<section id="testimonials" class="testimonials">
+  <div class="container">
+    <h2>What Our Students Say</h2>
+    <div class="testimonial-slider">
+
+      <!-- Testimonial Card 1 -->
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Student 1">
+        <p>"The Cyber Security & Full Stack Security Engineering course at Certed Technologies gave me hands-on experience in Ethical Hacking, Web Application Security, and Cloud Security. Performing real-world penetration testing projects helped me understand actual industry attack scenarios."</p>
+        <h4>Rahul Sharma</h4>
+        <span>Cyber Security Analyst</span>
+      </div>
+
+      <!-- Testimonial Card 2 -->
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Student 2">
+        <p>"The mentors are extremely supportive and the training is fully practical. Learning SIEM tools, incident response, and DevSecOps practices boosted my confidence in handling real-time security threats."</p>
+        <h4>Priya Singh</h4>
+        <span>SOC Analyst</span>
+      </div>
+
+      <!-- Testimonial Card 3 -->
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/men/50.jpg" alt="Student 3">
+        <p>"Working on full stack application security projects, securing APIs, implementing authentication systems, and protecting cloud infrastructure made the learning experience practical and career-focused."</p>
+        <h4>Ankit Verma</h4>
+        <span>Application Security Engineer</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+<style>
+/* ================================
+   Testimonials Section
+================================ */
+
+.testimonials {
+  padding: 80px 20px;
+  background-color: #f8f9fa;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #333;
+}
+
+/* ================================
+   Slider
+================================ */
+
+.testimonial-slider {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+
+  /* Hide scrollbar (Firefox, IE, Edge) */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar (Chrome, Safari, Opera) */
+.testimonial-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* ================================
+   Testimonial Card
+================================ */
+
+.testimonial-card {
+  background-color: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  min-width: 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.testimonial-card p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.testimonial-card h4 {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.testimonial-card span {
+  color: #f39c12;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+</style>
+<!-- Contact Section -->
+<section class="contact-section" id="contact">
+  <div class="container contact-grid">
+
+    <!-- Left Side - Contact Form -->
+    <div class="contact-card">
+      <h2>Get in Touch</h2>
+      <p>Speak with our course advisors and start your Data Science journey today.</p>
+
+      <form action="submit_form.php" method="POST">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Full Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+          <input type="text" name="subject" placeholder="Course Interested In" required>
+        </div>
+        <div class="form-group">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Request Callback</button>
+      </form>
+    </div>
+
+    <!-- Right Side - Contact Info -->
+    <div class="info-card">
+      <h3>Contact Information</h3>
+      <p><strong>Email:</strong> info@certedtechnologies.com</p>
+      <p><strong>Phone:</strong> +91 9876543210</p>
+      <p><strong>Location:</strong> Near Sector 15 Metro Station, Noida</p>
+
+      <h4>Nearby Areas We Serve</h4>
+      <p>
+        Sector 2, 12, 15, 16, 18, 31, 61, 62, 63, Greater Noida (Naya Bans,
+        Sector 10, Sector 6), Noida City Center, Noida Extension and more.
+      </p>
+
+      <p class="highlight">
+        Even 10–15 minutes of extra travel can give you the best industry-ready training
+        worth your investment.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Professional Footer -->
+<footer class="main-footer">
+  <div class="container footer-grid">
+
+    <!-- Students Zone -->
+    <div>
+      <h4>Students Zone</h4>
+      <ul>
+        <li>Blog</li>
+        <li>Tutorials</li>
+        <li>Video Reviews</li>
+        <li>Interview Questions</li>
+        <li>Placed Students List</li>
+      </ul>
+    </div>
+
+    <!-- Company -->
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li>About Us</li>
+        <li>Services</li>
+        <li>Branches</li>
+        <li>Corporate Training</li>
+        <li>Hire Talent</li>
+        <li>Careers</li>
+      </ul>
+    </div>
+
+    <!-- Top Courses -->
+    <div>
+      <h4>Top Online Courses</h4>
+      <ul>
+        <li>Data Science Training</li>
+        <li>Python Training</li>
+        <li>Machine Learning</li>
+        <li>Artificial Intelligence</li>
+        <li>AWS Training</li>
+        <li>DevOps Training</li>
+      </ul>
+    </div>
+
+    <!-- Policies -->
+    <div>
+      <h4>Legal & Policies</h4>
+      <ul>
+        <li>Terms & Conditions</li>
+        <li>Privacy Policy</li>
+        <li>Refund Policy</li>
+        <li>Cookie Policy</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Certed Technologies | All Rights Reserved
+  </div>
+</footer>
+
+
+<style>
+
+/* =====================================
+   Contact Section
+===================================== */
+
+.contact-section {
+  padding: 90px 20px;
+  background: #f4f7fc;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Contact & Info Cards */
+
+.contact-card,
+.info-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.contact-card p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* =====================================
+   Form Styles
+===================================== */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 0.95rem;
+  transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+}
+
+/* Button */
+
+.btn-primary {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: #fff;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.3);
+}
+
+/* =====================================
+   Info Card
+===================================== */
+
+.info-card h3 {
+  margin-bottom: 15px;
+}
+
+.info-card p {
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.info-card .highlight {
+  background: #eef5ff;
+  padding: 15px;
+  border-left: 4px solid #007bff;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+/* =====================================
+   Footer Section
+===================================== */
+
+.main-footer {
+  background: #111827;
+  color: #fff;
+  padding: 70px 20px 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-grid h4 {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.footer-grid ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-grid ul li {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #ccc;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.footer-grid ul li:hover {
+  color: #fff;
+  transform: translateX(5px);
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* =====================================
+   Responsive Design
+===================================== */
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>

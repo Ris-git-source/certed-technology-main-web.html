@@ -1,0 +1,42 @@
+{
+  "name": "certed-technologies",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "build": "echo 'No build step required for this project'",
+    "seed": "node backend/seeder.js -i",
+    "seed:destroy": "node backend/seeder.js -d",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "education",
+    "courses",
+    "e-learning",
+    "mern"
+  ],
+  "author": "Certed Technologies",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "express-validator": "^7.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.23.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.10",
+    "razorpay": "^2.9.6",
+    "stripe": "^20.0.0"
+  },
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "type": "commonjs"
+}
