@@ -7,6 +7,9 @@
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../public/css/style.css">
+
 <style>
 /* ============================================
    ROOT VARIABLES
@@ -18,247 +21,6 @@
     --light-color: #f8f9fa;
     --white: #ffffff;
 }
-
-/* ============================================
-   GLOBAL
-============================================ */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Segoe UI', sans-serif;
-    background: var(--light-color);
-    color: #333;
-    overflow-x: hidden;
-}
-
-section {
-    padding: 100px 0;
-}
-
-/* ============================================
-   NAVBAR STYLE
-============================================ */
-
-header {
-    position: fixed;
-    width: 100%;
-    top: 0;
-    background: var(--white);
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    padding: 15px 60px;
-    z-index: 1000;
-
-    /* ADD THIS */
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-/* Logo */
-header h1 {
-    font-size: 24px;
-    font-weight: 700;
-    color: var(--primary-color);
-}
-
-/* Nav Links Container */
-nav {
-    margin-left: auto;   /* Push nav to right */
-}
-
-/* Nav Links */
-nav a {
-    margin-left: 20px;
-    font-weight: 500;
-    color: #333;
-    text-decoration: none;
-    transition: 0.3s ease;
-}
-
-nav a:hover {
-    color: var(--primary-color);
-}
-
-/* ============================================
-   HERO SECTION
-============================================ */
-#home {
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    min-height: 90vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--white);
-    text-align: center;
-    padding-top: 120px;
-}
-
-#home h2 {
-    font-size: 48px;
-    font-weight: 700;
-}
-
-.hero-btn {
-    margin-top: 25px;
-    padding: 12px 30px;
-    background: var(--white);
-    color: var(--primary-color);
-    border: none;
-    border-radius: 8px;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.hero-btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-}
-
-/* ============================================
-   CARDS (Modern Bootstrap Style)
-============================================ */
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
-    margin-top: 40px;
-}
-
-.card {
-    border: none;
-    border-radius: 15px;
-    background: var(--white);
-    padding: 30px;
-    transition: 0.3s ease;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-}
-
-.card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 1rem 2rem rgba(0,0,0,0.2);
-}
-
-/* ============================================
-   TABLE
-============================================ */
-table {
-    width: 100%;
-    border-collapse: collapse;
-    background: var(--white);
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-th {
-    background: var(--primary-color);
-    color: white;
-    padding: 15px;
-}
-
-td {
-    padding: 12px;
-    border-bottom: 1px solid #eee;
-}
-
-/* ============================================
-   TESTIMONIAL CARD
-============================================ */
-.testimonial {
-    background: var(--light-color);
-    border-radius: 15px;
-    padding: 30px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-    display: none;
-}
-
-.testimonial.active {
-    display: block;
-}
-
-/* ============================================
-   FORM STYLE
-============================================ */
-form {
-    background: var(--white);
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-}
-
-form input,
-form textarea {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 15px;
-    border-radius: 8px;
-    border: 1px solid #ddd;
-}
-
-form input:focus,
-form textarea:focus {
-    border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(102,126,234,0.2);
-    outline: none;
-}
-
-form button {
-    background: var(--primary-color);
-    color: white;
-    padding: 12px;
-    border: none;
-    border-radius: 8px;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-form button:hover {
-    background: var(--secondary-color);
-    transform: translateY(-2px);
-}
-
-/* ============================================
-   FOOTER
-============================================ */
-footer {
-    background: var(--dark-color);
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-/* ============================================
-   ANIMATION
-============================================ */
-.fade {
-    opacity: 0;
-    transform: translateY(40px);
-    transition: 0.8s ease;
-}
-
-.fade.show {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-/* ============================================
-   RESPONSIVE
-============================================ */
-@media(max-width:768px){
-    header{
-        padding: 15px 20px;
-    }
-
-    #home h2{
-        font-size: 32px;
-    }
-}
-
 </style>
 
  
@@ -266,30 +28,98 @@ footer {
 
 <body>
 
+<!-- Header -->
 <header>
-<h1>Certed Technologies</h1>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#curriculum">Curriculum</a>
-<a href="#schedule">Schedule</a>
-<a href="#tools">Tools</a>
-<a href="#testimonials">Testimonials</a>
-<a href="#contact">Contact</a>
+
+<div id="header-placeholder">
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+<div class="container-fluid px-5">
+  
+<a class="navbar-brand fw-bold text-primary" href="#">
+  <i class="fas fa-graduation-cap"></i> Certed Technologies
+</a>
+  
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+  
+<div class="collapse navbar-collapse" id="navbarNav">
+  
+<ul class="navbar-nav ms-auto align-items-lg-center">
+  
+<li class="nav-item">
+<a class="nav-link" href="../pages/index.html">Home</a>
+</li>
+  
+  <!-- COURSES DROPDOWN -->
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+  Courses
+</a>
+  
+<div class="dropdown-menu p-3 shadow-lg border-0 rounded-3">
+  
+<a class="dropdown-item mb-2 p-2 hover-effect" href="data-analytics.html">
+<i class="fas fa-chart-line me-2 text-primary"></i>
+Data Analytics
+</a>
+  
+<a class="dropdown-item mb-2 p-2 hover-effect" href="data-science.html">
+<i class="fas fa-brain me-2 text-success"></i>
+  Data Science
+</a>
+  
+  <a class="dropdown-item mb-2 p-2 hover-effect" href="java-fullstack.html">
+  <i class="fas fa-layer-group me-2 text-warning"></i>
+  Java Full Stack
+  </a>
+  
+<a class="dropdown-item p-2 hover-effect" href="java.html">
+<i class="fas fa-code me-2 text-info"></i>
+  Java Programming
+</a>
+  
+</div>
+</li>
+  
+<li class="nav-item">
+    <a class="nav-link" href="../pages/about.html">About Us</a>
+</li>
+  
+<li class="nav-item">
+  <a class="nav-link" href="http://127.0.0.1:5501/frontend/pages/contact.html">Contact</a>
+</li>
+  
+<li class="nav-item d-flex align-items-center" id="authButtons">
+    <!-- Auth buttons will be loaded dynamically -->
+    <a class="btn btn-outline-primary btn-sm me-2" href="../pages/login.html">
+        <i class="fas fa-sign-in-alt"></i> Login
+    </a>
+    <a class="btn btn-primary btn-sm" href="../pages/register.html">
+        <i class="fas fa-user-plus"></i> Register
+    </a>
+</li>
+  
+</ul>
+  
+</div>
+</div>
 </nav>
+</div>
 </header>
 
 <!-- 1 HOME -->
 <!-- CORPORATE HERO SECTION -->
 <section class="corporate-hero">
-    <div class="hero-wrapper">
+<div class="container">
+  <div class="row align-items-center min-vh-90">
 
         <!-- LEFT CONTENT -->
-        <div class="hero-left">
+        <div class= "col-lg-6 aos-init aos-animate" data-aos="fade-right">
 
             <span class="badge">Top Rated Full Stack Mobile App Development in Noida</span>
 
-            <h1>
+            <h1 class="display-3 fw-bold text-white mb-4">
                  Master Certificate in Analysis & Simulation Training in Noida with 
                 <span>Real-Time Projects & Placement Support</span>
             </h1>
@@ -319,7 +149,7 @@ footer {
         </div>
 
         <!-- RIGHT SIDE IMAGE + FORM -->
-        <div class="hero-right">
+        <div class="hero-left col-lg-6 aos-init aos-animate" data-aos="fade-left">
 
             <div class="form-card">
                 <h3>Book Free Demo Class</h3>
@@ -332,7 +162,7 @@ footer {
             </div>
 
             <div class="hero-image">
-                <img src="https://res.cloudinary.com/dthpnue1d/image/upload/v1720511867/What_Defines_a_Custom_App_Development_786a541f0b.jpg" alt="Data Analytics Training">
+                <img src="https://www.luxalgo.com/blog/content/images/size/w700/format/webp/2025/04/Simulation--1.png" alt="Data Analytics Training">
             </div>
 
         </div>
@@ -565,9 +395,12 @@ footer {
 
 <!-- 2 ABOUT -->
 
-<section id="about" class="fade">
+<section class="featured-courses-section py-5 bg-light">
   <div class="container">
-    <h2>Why Choose Our Master Certificate in Analysis & Simulation?</h2>
+    <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Why Choose Our <span class="text-primary">Master Certificate in Analysis & Simulation?</span></h2>
+    </div>
+
     <p class="intro-text">
           The Master Certificate in Analysis & Simulation is an advanced, industry-driven
           certification program designed for mechanical and automotive engineering
@@ -972,9 +805,11 @@ footer {
 <!-- 4 SCHEDULE -->
 
 
-<section id="schedule" class="fade">
+<section class="featured-courses-section py-5 bg-light">
   <div class="container">
-    <h2>Batch Schedule</h2>
+    <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Batch <span class="text-primary">Schedule</span></h2>
+    </div>
 
     <!-- Table for Desktop -->
     <div class="table-responsive">
@@ -1185,8 +1020,12 @@ footer {
 
 
 <!-- 5 TOOLS -->
+<section class="featured-courses-section py-5 bg-light">
 <section id="program-details" class="fade">
-  <h2 class="section-title">Program Highlights</h2>
+    <div class="container">
+     <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Program Highlights – <span class="text-primary">Master Certificate in Product Design</span></h2>
+    </div>
 
   <div class="program-container">
 
@@ -1215,8 +1054,9 @@ footer {
         <li><i class="fas fa-briefcase"></i> Freelance Simulation Specialist</li>
       </ul>
     </div>
-
+</div>
   </div>
+  </section>
 </section>
 <!-- CSS -->
 <style>
@@ -1290,9 +1130,12 @@ footer {
 
 <!-- 6 TESTIMONIALS -->
 <!-- Testimonial Section -->
+<section class="featured-courses-section py-5 bg-light">
 <section id="testimonials" class="testimonials">
   <div class="container">
-    <h2>What Our Students Say</h2>
+     <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">What Our <span class="text-primary">Students Say</span></h2>
+    </div>
     <div class="testimonial-slider">
 
       <!-- Testimonial Card 1 -->
@@ -1321,6 +1164,7 @@ footer {
 
     </div>
   </div>
+  </section>
 </section>
 
 <style>
@@ -1459,63 +1303,90 @@ footer {
 
 
 <!-- Professional Footer -->
-<footer class="main-footer">
-  <div class="container footer-grid">
+<footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4">
+            <!-- About Section -->
+            <div class="col-lg-4 col-md-6">
+                <h5 class="fw-bold mb-3">
+                    <i class="fas fa-graduation-cap text-primary"></i> Certed Technologies
+                </h5>
+                <p class="text-white-50">
+                    Leading IT training institute providing professional courses with industry-recognized certifications. 
+                    Transform your career with our expert-led programs.
+                </p>
+                <div class="social-links mt-3">
+                    <a href="https://www.facebook.com/certedtechnologies" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="https://www.linkedin.com/company/certed-technologies/" class="text-white me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+                    <a href="https://www.instagram.com/certed_tech/" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="https://www.youtube.com/@CertEDTechnologies" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                </div>
+            </div>
 
-    <!-- Students Zone -->
-    <div>
-      <h4>Students Zone</h4>
-      <ul>
-        <li>Blog</li>
-        <li>Tutorials</li>
-        <li>Video Reviews</li>
-        <li>Interview Questions</li>
-        <li>Placed Students List</li>
-      </ul>
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <h5 class="fw-bold mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/courses.html" class="text-white-50 text-decoration-none">All Courses</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/about.html" class="text-white-50 text-decoration-none">About Us</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/blog.html" class="text-white-50 text-decoration-none">Blog</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Popular Courses -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-3">Popular Courses</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="/courses?category=web-development" class="text-white-50 text-decoration-none">Web Development</a></li>
+                    <li class="mb-2"><a href="/courses?category=python" class="text-white-50 text-decoration-none">Python Programming</a></li>
+                    <li class="mb-2"><a href="/courses?category=data-science" class="text-white-50 text-decoration-none">Data Science</a></li>
+                    <li class="mb-2"><a href="/courses?category=cloud" class="text-white-50 text-decoration-none">Cloud Computing</a></li>
+                    <li class="mb-2"><a href="/courses?category=cybersecurity" class="text-white-50 text-decoration-none">Cybersecurity</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-3">Contact Us</h5>
+                <ul class="list-unstyled text-white-50">
+                    <li class="mb-2">
+                        <i class="fas fa-map-marker-alt me-2"></i>
+                        Noida, Delhi NCR, India <br>Gwalior, Madhya Pradesh, India
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-phone me-2"></i>
+                        +91-8920158923
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-envelope me-2"></i>
+                        support@certedtechnologies.com
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-clock me-2"></i>
+                        Mon - Sat: 9:00 AM - 9:00 PM
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr class="border-secondary my-4">
+
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0 text-white-50">
+                    &copy; 2016 Certed Technologies. All Rights Reserved.
+                </p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="#" class="text-white-50 text-decoration-none me-3">Privacy Policy</a>
+                <a href="#" class="text-white-50 text-decoration-none me-3">Terms & Conditions</a>
+                <a href="#" class="text-white-50 text-decoration-none">Refund Policy</a>
+            </div>
+        </div>
     </div>
-
-    <!-- Company -->
-    <div>
-      <h4>Company</h4>
-      <ul>
-        <li>About Us</li>
-        <li>Services</li>
-        <li>Branches</li>
-        <li>Corporate Training</li>
-        <li>Hire Talent</li>
-        <li>Careers</li>
-      </ul>
-    </div>
-
-    <!-- Top Courses -->
-    <div>
-      <h4>Top Online Courses</h4>
-      <ul>
-        <li>Data Science Training</li>
-        <li>Python Training</li>
-        <li>Machine Learning</li>
-        <li>Artificial Intelligence</li>
-        <li>AWS Training</li>
-        <li>DevOps Training</li>
-      </ul>
-    </div>
-
-    <!-- Policies -->
-    <div>
-      <h4>Legal & Policies</h4>
-      <ul>
-        <li>Terms & Conditions</li>
-        <li>Privacy Policy</li>
-        <li>Refund Policy</li>
-        <li>Cookie Policy</li>
-      </ul>
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    © 2026 Certed Technologies | All Rights Reserved
-  </div>
 </footer>
 
 

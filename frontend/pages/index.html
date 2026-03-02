@@ -20,6 +20,7 @@
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="../public/css/style.css">
+    </script>
 </head>
 
 <body>
@@ -39,7 +40,7 @@
                         with hands-on training.
                     </p>
                     <div class="d-flex flex-wrap gap-3 mb-4">
-                        <a href="../pages/courses.html" class="btn btn-warning btn-lg px-5 py-3">
+                        <a href="http://127.0.0.1:5501/frontend/pages/courses.html" class="btn btn-warning btn-lg px-5 py-3">
                             <i class="fas fa-graduation-cap me-2"></i>Explore Courses
                         </a>
                         <a href="../pages/contact.html" class="btn btn-outline-light btn-lg px-5 py-3">
@@ -72,24 +73,132 @@
     </section>
 
     <!-- Search Bar Section -->
-    <section class="search-bar-section py-4 bg-light shadow">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-10">
-                    <form id="searchForm" class="d-flex gap-3">
-                        <div class="input-group flex-grow-1">
-                            <span class="input-group-text bg-white">
-                                <i class="fas fa-search text-primary"></i>
-                            </span>
-                            <input type="text" id="courseSearchInput" class="form-control form-control-lg"
-                                placeholder="Search for courses (e.g., Python, Java, Data Science...)">
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-lg px-4">Search</button>
-                    </form>
-                </div>
+   <section class="search-bar-section py-4 bg-light shadow position-relative">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 position-relative">
+                <form id="searchForm" class="d-flex gap-3">
+                    <div class="input-group flex-grow-1 position-relative">
+                        <span class="input-group-text bg-white">
+                            <i class="fas fa-search text-primary"></i>
+                        </span>
+                        <input type="text" id="courseSearchInput"
+                            class="form-control form-control-lg"
+                            placeholder="Search for courses...">
+
+                        <!-- 🔥 Suggestion Box -->
+                        <div id="suggestionsBox" class="suggestions-box"></div>
+                    </div>
+
+                    <button type="submit"
+                        class="btn btn-primary btn-lg px-4">Search</button>
+                </form>
             </div>
         </div>
-    </section>
+    </div>
+</section>
+ <style>
+.suggestions-box {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    z-index: 999;
+    max-height: 250px;
+    overflow-y: auto;
+    display: none;
+}
+
+.suggestion-item {
+    padding: 12px 18px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+}
+
+.suggestion-item:hover {
+    background: #f1f7ff;
+}
+</style>
+<script>
+const courses = {
+    
+    "Java": "http://127.0.0.1:5501/frontend/pages/java.html",
+    "Data Science": "http://127.0.0.1:5501/frontend/pages/data-science.html",
+    "Web Development": "http://127.0.0.1:5501/frontend/pages/full%20stack%20web%20development.html",
+    "data-analytics": "http://127.0.0.1:5501/frontend/pages/data-analytics.html",
+    "app development": "http://127.0.0.1:5501/frontend/pages/fullstackmobileappdevelopment.html",
+    "Cyber Security": "http://127.0.0.1:5501/frontend/pages/CyberSecurity&FullStackSecureDevelopment.html",
+    "Cloud Computing": "http://127.0.0.1:5501/frontend/pages/Full-Stack-Cloud&DevOps-Engineering.html",
+    "Digital Marketing": "http://127.0.0.1:5501/frontend/pages/mast-cer-digit-mark.html",
+    "project management": "http://127.0.0.1:5501/frontend/pages/mast-cer-project-man.html",
+    "Architecture Design": "http://127.0.0.1:5501/frontend/pages/mast-cert-arti-design.html",
+    "product design": "http://127.0.0.1:5501/frontend/pages/mast-cert-in-prod-design.html",
+    "structure design": "http://127.0.0.1:5501/frontend/pages/mast-cert-in-struct-design.html",
+    "interior design": "http://127.0.0.1:5501/frontend/pages/mast-cert-interior-design.html",
+    "building inform": "http://127.0.0.1:5501/frontend/pages/mast-certi-in-build-inform-model.html",
+    "Analysis & Simulation Training": "http://127.0.0.1:5501/frontend/pages/master-certificate-in-Analysis.html"
+};
+
+const input = document.getElementById("courseSearchInput");
+const suggestionsBox = document.getElementById("suggestionsBox");
+
+// 🔥 Typing Event
+input.addEventListener("input", function() {
+    const value = this.value.toLowerCase();
+    suggestionsBox.innerHTML = "";
+
+    if (!value) {
+        suggestionsBox.style.display = "none";
+        return;
+    }
+
+    let found = false;
+
+    for (let course in courses) {
+        if (course.toLowerCase().includes(value)) {
+            found = true;
+
+            const div = document.createElement("div");
+            div.classList.add("suggestion-item");
+            div.textContent = course;
+
+            div.addEventListener("click", function() {
+                window.location.href = courses[course];
+            });
+
+            suggestionsBox.appendChild(div);
+        }
+    }
+
+    suggestionsBox.style.display = found ? "block" : "none";
+});
+
+// 🔥 Enter Press Redirect
+document.getElementById("searchForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const value = input.value.toLowerCase().trim();
+
+    for (let course in courses) {
+        if (course.toLowerCase() === value) {
+            window.location.href = courses[course];
+            return;
+        }
+    }
+
+    alert("Course not found!");
+});
+
+// 🔥 Click outside close
+document.addEventListener("click", function(e) {
+    if (!e.target.closest(".input-group")) {
+        suggestionsBox.style.display = "none";
+    }
+});
+</script>
+   
 
     <!-- Course Categories Section -->
     <section class="categories-section py-5">
@@ -245,19 +354,102 @@
                 </div>
             </div>
         </div>
-    </section>
+        <!-- Testimonials Section -->
+       <section id="testimonials" class="testimonials py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">What Our Students Say</h2>
+    <div id="testimonialSlider" class="row g-4"></div>
+  </div>
+</section>
+<!-- Student Details Modal -->
+<div class="modal fade" id="studentModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Student Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <h4 id="studentName"></h4>
+        <p><strong>Role:</strong> <span id="studentRole"></span></p>
+        <p><strong>Skills:</strong> <span id="studentSkills"></span></p>
+        <p><strong>Experience:</strong> <span id="studentExperience"></span></p>
+        <p><strong>Status:</strong> <span id="studentStatus"></span></p>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
-    <!-- Testimonials Section -->
-    <section class="testimonials-section py-5 bg-light">
-        <div class="container">
-            <div class="text-center mb-5" data-aos="fade-up">
-                <h2 class="display-5 fw-bold">What Our <span class="text-primary">Students Say</span></h2>
-                <p class="lead text-muted">Success stories from our alumni</p>
-            </div>
-            <div id="testimonialsContainer" class="row g-4"></div>
+  const students = [
+    {
+      name: "Rahul Sharma",
+      role: "Java Developer",
+      image: "https://randomuser.me/api/portraits/men/32.jpg",
+      review: "The Java Full Stack training gave me strong command over Core Java and Spring Boot.",
+      skills: "Core Java, Spring Boot, REST APIs, MySQL",
+      experience: "2 Years Experience",
+      status: "Placed at MNC Company"
+    },
+    {
+  name: "Priya Singh",
+  role: "Data Scientist",
+  image: "https://randomuser.me/api/portraits/women/44.jpg",
+  review: "The Data Science program helped me master Python, Machine Learning, and real-world data analysis projects.",
+  skills: "Python, Pandas, NumPy, Machine Learning, Power BI",
+  experience: "2 Years Experience in Data Analytics",
+  status: "Working as Data Scientist in IT Company"
+},
+{
+  name: "Ankit Verma",
+  role: "Cloud Computing Engineer",
+  image: "https://randomuser.me/api/portraits/men/50.jpg",
+  review: "Hands-on training on AWS, cloud deployment, and DevOps tools gave me strong industry-ready skills.",
+  skills: "AWS, EC2, S3, Docker, Kubernetes, CI/CD",
+  experience: "1.5 Years Experience in Cloud Infrastructure",
+  status: "Cloud Engineer at MNC"
+}
+  ];
+
+  const slider = document.getElementById("testimonialSlider");
+
+  students.forEach((student, index) => {
+    slider.innerHTML += `
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 text-center p-3">
+          <img src="${student.image}" class="rounded-circle mx-auto mb-3" width="100" height="100">
+          <p>"${student.review}"</p>
+          <h5 class="mt-2">${student.name}</h5>
+          <span class="text-muted">${student.role}</span>
+          <br><br>
+          <button class="btn btn-primary btn-sm view-btn" data-index="${index}">
+            View Details
+          </button>
         </div>
-    </section>
+      </div>
+    `;
+  });
 
+  // Event Delegation (Better Practice)
+  slider.addEventListener("click", function (e) {
+    if (e.target.classList.contains("view-btn")) {
+      const index = e.target.getAttribute("data-index");
+      const student = students[index];
+
+      document.getElementById("studentName").innerText = student.name;
+      document.getElementById("studentRole").innerText = student.role;
+      document.getElementById("studentSkills").innerText = student.skills;
+      document.getElementById("studentExperience").innerText = student.experience;
+      document.getElementById("studentStatus").innerText = student.status;
+
+      const modal = new bootstrap.Modal(document.getElementById('studentModal'));
+      modal.show();
+    }
+  });
+
+});
+</script>
     <!-- CTA Section -->
     <section class="cta-section py-5 bg-primary text-white">
         <div class="container">
@@ -277,97 +469,188 @@
 
     <!-- Newsletter Section -->
     <section class="newsletter-section py-5">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-8 text-center" data-aos="fade-up">
-                    <h3 class="fw-bold mb-3">Subscribe to Our Newsletter</h3>
-                    <p class="text-muted mb-4">Get the latest updates on courses, offers, and industry news</p>
-                    <form id="newsletterForm" class="row g-3 justify-content-center">
-                        <div class="col-md-6">
-                            <input type="email" class="form-control form-control-lg" id="newsletterEmail"
-                                placeholder="Enter your email" required>
-                        </div>
-                        <div class="col-md-auto">
-                            <button type="submit" class="btn btn-primary btn-lg">Subscribe</button>
-                        </div>
-                    </form>
-                </div>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center" data-aos="fade-up">
+                <h3 class="fw-bold mb-3">Subscribe to Our Newsletter</h3>
+                <p class="text-muted mb-4">Get the latest updates on courses, offers, and industry news</p>
+
+                <form id="newsletterForm" class="row g-3 justify-content-center">
+                    <div class="col-md-6">
+                        <input type="email" class="form-control form-control-lg" id="newsletterEmail"
+                            placeholder="Enter your email" required>
+                    </div>
+                    <div class="col-md-auto">
+                        <button type="submit" class="btn btn-primary btn-lg">Subscribe</button>
+                    </div>
+                </form>
+
+                <!-- Success / Error Message -->
+                <div id="newsletterMessage" class="mt-3"></div>
+
             </div>
         </div>
-    </section>
+    </div>
+</section>
+<script>
+document.getElementById("newsletterForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const emailInput = document.getElementById("newsletterEmail");
+    const messageDiv = document.getElementById("newsletterMessage");
+    const email = emailInput.value;
+
+    try {
+        const response = await fetch("http://localhost:5000/api/newsletter", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ email })
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+            messageDiv.innerHTML = `
+                <div class="alert alert-success">
+                    ✅ Successfully Subscribed!
+                </div>
+            `;
+            emailInput.value = ""; // Clear input
+        } else {
+            messageDiv.innerHTML = `
+                <div class="alert alert-danger">
+                    ❌ ${result.message}
+                </div>
+            `;
+        }
+
+    } catch (error) {
+        messageDiv.innerHTML = `
+            <div class="alert alert-danger">
+                ❌ Server error. Please try again later.
+            </div>
+        `;
+    }
+});
+</script>
 
     <!-- Footer Placeholder -->
     <div id="footer-placeholder"></div>
 
     <!-- Enquiry Modal -->
-    <div class="modal fade" id="quickEnquiryModal" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content border-0 shadow-lg" style="border-radius: 20px; overflow: hidden;">
-                <button type="button"
-                    class="btn-close position-absolute top-0 end-0 m-3 bg-white rounded-circle p-2 shadow-sm"
-                    data-bs-dismiss="modal" aria-label="Close"
-                    style="z-index: 10; width: 32px; height: 32px;"></button>
+<div class="modal fade" id="quickEnquiryModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg" style="border-radius: 20px; overflow: hidden;">
+            <button type="button"
+                class="btn-close position-absolute top-0 end-0 m-3 bg-white rounded-circle p-2 shadow-sm"
+                data-bs-dismiss="modal" aria-label="Close"
+                style="z-index: 10; width: 32px; height: 32px;"></button>
 
-                <div class="modal-body p-0">
-                    <div class="row g-0">
-                        <div class="col-md-5 d-flex align-items-center justify-content-center text-white p-4"
-                            style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
-                            <div class="text-center">
-                                <div class="mb-4">
-                                    <img src="https://ui-avatars.com/api/?name=Certed+Tech&background=ffffff&color=667eea&size=120&bold=true"
-                                        alt="Avatar" class="rounded-circle border border-3 border-white shadow">
-                                </div>
-                                <h4 class="fw-bold mb-2">Master <span class="text-warning">IT Skills</span></h4>
-                                <p class="mb-0">for a Brighter <span class="text-warning fw-bold">Future!</span></p>
+            <div class="modal-body p-0">
+                <div class="row g-0">
+                    
+                    <!-- Left Side -->
+                    <div class="col-md-5 d-flex align-items-center justify-content-center text-white p-4"
+                        style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="text-center">
+                            <div class="mb-4">
+                                <img src="https://ui-avatars.com/api/?name=Certed+Tech&background=ffffff&color=667eea&size=120&bold=true"
+                                    alt="Avatar" class="rounded-circle border border-3 border-white shadow">
                             </div>
+                            <h4 class="fw-bold mb-2">Master <span class="text-warning">IT Skills</span></h4>
+                            <p class="mb-0">for a Brighter <span class="text-warning fw-bold">Future!</span></p>
                         </div>
+                    </div>
 
-                        <div class="col-md-7 bg-white p-4">
-                            <h5 class="fw-bold mb-3 text-center text-primary">Quick Enquiry</h5>
-                            <form id="quickEnquiryPopupForm">
-                                <div class="mb-3">
-                                    <input type="text" class="form-control form-control-lg" name="name"
-                                        placeholder="Full Name" required style="border-radius: 10px;">
-                                </div>
-                                <div class="mb-3">
-                                    <input type="email" class="form-control form-control-lg" name="email"
-                                        placeholder="Email Address" required style="border-radius: 10px;">
-                                </div>
-                                <div class="mb-3">
-                                    <input type="tel" class="form-control form-control-lg" name="phone"
-                                        pattern="[0-9]{10}" placeholder="Phone Number" required
-                                        style="border-radius: 10px;">
-                                </div>
-                                <div class="mb-3">
-                                    <select class="form-select form-select-lg" name="courseName"
-                                        style="border-radius: 10px;">
-                                        <option value="">Select a Course</option>
-                                        <option>Data Analytics</option>
-                                        <option>Data Science</option>
-                                        <option>Java Programming</option>
-                                        <option>Java Full Stack</option>
-                                        <option>Other</option>
-                                    </select>
-                                </div>
-                                <div class="mb-3">
-                                    <select class="form-select form-select-lg" name="city" style="border-radius: 10px;">
-                                        <option value="">Select a Branch</option>
-                                        <option>Noida</option>
-                                        <option>Gwalior</option>
-                                        <option>Online</option>
-                                    </select>
-                                </div>
-                                <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold shadow"
-                                    style="border-radius: 10px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border: none;">
-                                    Submit
-                                </button>
-                            </form>
-                        </div>
+                    <!-- Right Side -->
+                    <div class="col-md-7 bg-white p-4">
+                        <h5 class="fw-bold mb-3 text-center text-primary">Quick Enquiry</h5>
+
+                        <form id="quickEnquiryPopupForm">
+
+                            <div class="mb-3">
+                                <input type="text" class="form-control form-control-lg" name="name"
+                                    placeholder="Full Name" required style="border-radius: 10px;">
+                            </div>
+
+                            <div class="mb-3">
+                                <input type="email" class="form-control form-control-lg" name="email"
+                                    placeholder="Email Address" required style="border-radius: 10px;">
+                            </div>
+
+                            <div class="mb-3">
+                                <input type="tel" class="form-control form-control-lg" name="phone"
+                                    pattern="[0-9]{10}" placeholder="Phone Number" required
+                                    style="border-radius: 10px;">
+                            </div>
+
+                            <div class="mb-3">
+                                <select class="form-select form-select-lg" name="courseName"
+                                    style="border-radius: 10px;">
+                                    <option value="">Select a Course</option>
+                                    <option>Data Analytics</option>
+                                    <option>Data Science</option>
+                                    <option>Java Programming</option>
+                                    <option>Java Full Stack</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <select class="form-select form-select-lg" name="city" style="border-radius: 10px;">
+                                    <option value="">Select a Branch</option>
+                                    <option>Noida</option>
+                                    <option>Gwalior</option>
+                                    <option>Online</option>
+                                </select>
+                            </div>
+
+                            <button type="submit"
+                                class="btn btn-primary btn-lg w-100 fw-bold shadow"
+                                style="border-radius: 10px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border: none;">
+                                Submit
+                            </button>
+
+                            <!-- Success Message -->
+                            <div id="quickEnquiryMessage" class="mt-3 text-center"></div>
+
+                        </form>
                     </div>
                 </div>
             </div>
         </div>
     </div>
+</div>
+
+
+<!-- JavaScript -->
+<script>
+document.getElementById("quickEnquiryPopupForm").addEventListener("submit", function(e) {
+    e.preventDefault(); 
+
+    const messageDiv = document.getElementById("quickEnquiryMessage");
+
+    messageDiv.innerHTML = `
+        <div class="alert alert-success" style="border-radius:10px;">
+            🎉 Your response submitted successfully!
+        </div>
+    `;
+
+    this.reset();
+
+    // 3 second baad modal close
+    setTimeout(() => {
+        var modalElement = document.getElementById('quickEnquiryModal');
+        var modalInstance = bootstrap.Modal.getInstance(modalElement);
+        if(modalInstance){
+            modalInstance.hide();
+        }
+        messageDiv.innerHTML = "";
+    }, 3000);
+});
+</script>
 
     <!-- Floating Action Buttons -->
     <div class="floating-actions">

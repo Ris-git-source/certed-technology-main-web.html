@@ -152,39 +152,7 @@ errorBox.classList.remove("d-none");
 });
 </script>
 
-// Password match check
-if (password !== confirmPassword) {
-errorBox.innerText = "Passwords do not match!";
-errorBox.classList.remove("d-none");
-return;
-}
 
-// Get existing users
-let users = JSON.parse(localStorage.getItem("users")) || [];
-
-// Check if email already exists
-const userExists = users.find(user => user.email === email);
-if (userExists) {
-errorBox.innerText = "Email already registered!";
-errorBox.classList.remove("d-none");
-return;
-}
-
-// Add new user
-users.push({ name, email, phone, password });
-
-// Save to LocalStorage
-localStorage.setItem("users", JSON.stringify(users));
-
-successBox.innerText = "Registration Successful! Redirecting to login...";
-successBox.classList.remove("d-none");
-
-form.reset();
-
-// Redirect after 2 sec
-setTimeout(() => {
-window.location.href = "./login.html";
-}, 2000);
 
 });
 

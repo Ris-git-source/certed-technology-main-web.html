@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Certed Technologies | Data Science Training in Noida</title>
 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../public/css/style.css">
 
 <style>
   /* ============================================
@@ -43,21 +46,6 @@ section {
 /* ============================================
    NAVBAR STYLE
 ============================================ */
-
-header {
-    position: fixed;
-    width: 100%;
-    top: 0;
-    background: var(--white);
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    padding: 15px 60px;
-    z-index: 1000;
-
-    /* ADD THIS */
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
 
 /* Logo */
 header h1 {
@@ -266,33 +254,102 @@ footer {
 
 <body>
 
+<!-- Header -->
 <header>
-<h1>Certed Technologies</h1>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#curriculum">Curriculum</a>
-<a href="#schedule">Schedule</a>
-<a href="#tools">Tools</a>
-<a href="#testimonials">Testimonials</a>
-<a href="#contact">Contact</a>
+
+<div id="header-placeholder">
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+<div class="container-fluid px-5">
+  
+<a class="navbar-brand fw-bold text-primary" href="#">
+  <i class="fas fa-graduation-cap"></i> Certed Technologies
+</a>
+  
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+  
+<div class="collapse navbar-collapse" id="navbarNav">
+  
+<ul class="navbar-nav ms-auto align-items-lg-center">
+  
+<li class="nav-item">
+<a class="nav-link" href="../pages/index.html">Home</a>
+</li>
+  
+  <!-- COURSES DROPDOWN -->
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+  Courses
+</a>
+  
+<div class="dropdown-menu p-3 shadow-lg border-0 rounded-3">
+  
+<a class="dropdown-item mb-2 p-2 hover-effect" href="data-analytics.html">
+<i class="fas fa-chart-line me-2 text-primary"></i>
+Data Analytics
+</a>
+  
+<a class="dropdown-item mb-2 p-2 hover-effect" href="data-science.html">
+<i class="fas fa-brain me-2 text-success"></i>
+  Data Science
+</a>
+  
+  <a class="dropdown-item mb-2 p-2 hover-effect" href="java-fullstack.html">
+  <i class="fas fa-layer-group me-2 text-warning"></i>
+  Java Full Stack
+  </a>
+  
+<a class="dropdown-item p-2 hover-effect" href="java.html">
+<i class="fas fa-code me-2 text-info"></i>
+  Java Programming
+</a>
+  
+</div>
+</li>
+  
+<li class="nav-item">
+    <a class="nav-link" href="../pages/about.html">About Us</a>
+</li>
+  
+<li class="nav-item">
+  <a class="nav-link" href="http://127.0.0.1:5501/frontend/pages/contact.html">Contact</a>
+</li>
+  
+<li class="nav-item d-flex align-items-center" id="authButtons">
+    <!-- Auth buttons will be loaded dynamically -->
+    <a class="btn btn-outline-primary btn-sm me-2" href="../pages/login.html">
+        <i class="fas fa-sign-in-alt"></i> Login
+    </a>
+    <a class="btn btn-primary btn-sm" href="../pages/register.html">
+        <i class="fas fa-user-plus"></i> Register
+    </a>
+</li>
+  
+</ul>
+  
+</div>
+</div>
 </nav>
+</div>
 </header>
 
 <!-- 1 HOME -->
 <!-- CORPORATE HERO SECTION -->
 <section class="corporate-hero">
-    <div class="hero-wrapper">
+<div class="container">
+  <div class="row align-items-center gy-5">
 
         <!-- LEFT CONTENT -->
-        <div class="hero-left">
+        <div class= "col-lg-6 aos-init aos-animate" data-aos="fade-right">
 
-            <span class="badge">Top Rated Data Analytics Institute in Noida</span>
-
-            <h1>
+            <h1 class="display-3 fw-bold text-white mb-4">
                 Data Science Training in Noida with 
                 <span>Real-Time Projects & Placement Support</span>
             </h1>
+
+            <span class="badge">Top Rated Data Analytics Institute in Noida</span>
+
 
             <div class="rating-box">
                 ⭐ 1960+ Ratings | <strong>4.9/5</strong> Student Satisfaction
@@ -320,7 +377,7 @@ footer {
         </div>
 
         <!-- RIGHT SIDE IMAGE + FORM -->
-        <div class="hero-right">
+        <div class= "hero-left col-lg-6 aos-init aos-animate" data-aos="fade-left">
 
             <div class="form-card">
                 <h3>Book Free Demo Class</h3>
@@ -337,7 +394,8 @@ footer {
             </div>
 
         </div>
-
+    </div>
+    </div>
     </div>
 </section>
 
@@ -566,9 +624,11 @@ footer {
 
 <!-- 2 ABOUT -->
 
-<section id="about" class="fade">
+<section class="featured-courses-section py-5 bg-light">
   <div class="container">
-    <h2>Why Choose Our Data Science Course?</h2>
+    <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Why Choose Our <span class="text-primary">Data Science Course?</span></h2>
+    </div>
     <p class="intro-text">
       Our Data Science program is designed by industry experts covering Python, Machine Learning, Deep Learning, NLP, Power BI and real-time projects to prepare students for global opportunities.
     </p>
@@ -720,7 +780,11 @@ footer {
 
 <!-- 3 CURRICULUM -->
 <section id="curriculum" class="fade">
-  <h2>Course Curriculum</h2>
+<div class="featured-courses-section py-5 bg-light">
+<div class="container">
+  <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Course <span class="text-primary">Curriculum</span></h2>
+  </div>
   <div class="grid">
     <!-- Python for Data Science -->
     <div class="card">
@@ -804,6 +868,8 @@ footer {
         <li>Machine Learning Model Deployment</li>
       </ul>
     </div>
+  </div>
+  </div>
   </div>
 </section>
 
@@ -946,9 +1012,11 @@ footer {
 <!-- 4 SCHEDULE -->
 
 
-<section id="schedule" class="fade">
+<section class="featured-courses-section py-5 bg-light">
   <div class="container">
-    <h2>Batch Schedule</h2>
+    <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Batch <span class="text-primary">Schedule</span></h2>
+    </div>
 
     <!-- Table for Desktop -->
     <div class="table-responsive">
@@ -1259,9 +1327,12 @@ footer {
 </style>
 <!-- 6 TESTIMONIALS -->
 <!-- Testimonial Section -->
+<section class="featured-courses-section py-5 bg-light">
 <section id="testimonials" class="testimonials">
   <div class="container">
-    <h2>What Our Students Say</h2>
+     <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">What Our <span class="text-primary">Students Say</span></h2>
+    </div>
     <div class="testimonial-slider">
 
       <!-- Testimonial Card 1 -->
@@ -1290,6 +1361,7 @@ footer {
 
     </div>
   </div>
+</section>
 </section>
 
 
@@ -1429,175 +1501,90 @@ footer {
 
 
 <!-- Professional Footer -->
-<footer class="main-footer">
-  <div class="container footer-grid">
+<footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4">
+            <!-- About Section -->
+            <div class="col-lg-4 col-md-6">
+                <h5 class="fw-bold mb-3">
+                    <i class="fas fa-graduation-cap text-primary"></i> Certed Technologies
+                </h5>
+                <p class="text-white-50">
+                    Leading IT training institute providing professional courses with industry-recognized certifications. 
+                    Transform your career with our expert-led programs.
+                </p>
+                <div class="social-links mt-3">
+                    <a href="https://www.facebook.com/certedtechnologies" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="https://www.linkedin.com/company/certed-technologies/" class="text-white me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+                    <a href="https://www.instagram.com/certed_tech/" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="https://www.youtube.com/@CertEDTechnologies" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                </div>
+            </div>
 
-    <!-- Students Zone -->
-    <div>
-      <h4>Students Zone</h4>
-      <ul>
-        <li>Blog</li>
-        <li>Tutorials</li>
-        <li>Video Reviews</li>
-        <li>Interview Questions</li>
-        <li>Placed Students List</li>
-      </ul>
-    </div>
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <h5 class="fw-bold mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/courses.html" class="text-white-50 text-decoration-none">All Courses</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/about.html" class="text-white-50 text-decoration-none">About Us</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/blog.html" class="text-white-50 text-decoration-none">Blog</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
 
-    <!-- Company -->
-    <div>
-      <h4>Company</h4>
-      <ul>
-        <li>About Us</li>
-        <li>Services</li>
-        <li>Branches</li>
-        <li>Corporate Training</li>
-        <li>Hire Talent</li>
-        <li>Careers</li>
-      </ul>
-    </div>
+            <!-- Popular Courses -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-3">Popular Courses</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/full%20stack%20web%20development.html" class="text-white-50 text-decoration-none">Web Development</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/java.html" class="text-white-50 text-decoration-none">Java Programming</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/data-science.html" class="text-white-50 text-decoration-none">Data Science</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/Full-Stack-Cloud&DevOps-Engineering.html" class="text-white-50 text-decoration-none">Cloud Computing</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:5501/frontend/pages/CyberSecurity&FullStackSecureDevelopment.html" class="text-white-50 text-decoration-none">Cybersecurity</a></li>
+                </ul>
+            </div>
 
-    <!-- Top Courses -->
-    <div>
-      <h4>Top Online Courses</h4>
-      <ul>
-        <li>Data Science Training</li>
-        <li>Python Training</li>
-        <li>Machine Learning</li>
-        <li>Artificial Intelligence</li>
-        <li>AWS Training</li>
-        <li>DevOps Training</li>
-      </ul>
-    </div>
-
-    <!-- Policies -->
-    <div>
-      <h4>Legal & Policies</h4>
-      <ul>
-        <li>Terms & Conditions</li>
-        <li>Privacy Policy</li>
-        <li>Refund Policy</li>
-        <li>Cookie Policy</li>
-      </ul>
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    © 2026 Certed Technologies | All Rights Reserved
-  </div>
-</footer>
-
-
-<style>
-
-<!-- Contact Section -->
-<section class="contact-section" id="contact">
-  <div class="container contact-grid">
-
-    <!-- Left Side - Contact Form -->
-    <div class="contact-card">
-      <h2>Get in Touch</h2>
-      <p>Speak with our course advisors and start your Data Science journey today.</p>
-
-      <form action="submit_form.php" method="POST">
-        <div class="form-group">
-          <input type="text" name="name" placeholder="Full Name" required>
+            <!-- Contact Info -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-3">Contact Us</h5>
+                <ul class="list-unstyled text-white-50">
+                    <li class="mb-2">
+                        <i class="fas fa-map-marker-alt me-2"></i>
+                        Noida, Delhi NCR, India <br>Gwalior, Madhya Pradesh, India
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-phone me-2"></i>
+                        +91-8920158923
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-envelope me-2"></i>
+                        support@certedtechnologies.com
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-clock me-2"></i>
+                        Mon - Sat: 9:00 AM - 9:00 PM
+                    </li>
+                </ul>
+            </div>
         </div>
-        <div class="form-group">
-          <input type="email" name="email" placeholder="Email Address" required>
+
+        <hr class="border-secondary my-4">
+
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0 text-white-50">
+                    &copy; 2016 Certed Technologies. All Rights Reserved.
+                </p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="#" class="text-white-50 text-decoration-none me-3">Privacy Policy</a>
+                <a href="#" class="text-white-50 text-decoration-none me-3">Terms & Conditions</a>
+                <a href="#" class="text-white-50 text-decoration-none">Refund Policy</a>
+            </div>
         </div>
-        <div class="form-group">
-          <input type="text" name="subject" placeholder="Course Interested In" required>
-        </div>
-        <div class="form-group">
-          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-        </div>
-        <button type="submit" class="btn-primary">Request Callback</button>
-      </form>
     </div>
-
-    <!-- Right Side - Contact Info -->
-    <div class="info-card">
-      <h3>Contact Information</h3>
-      <p><strong>Email:</strong> info@certedtechnologies.com</p>
-      <p><strong>Phone:</strong> +91 9876543210</p>
-      <p><strong>Location:</strong> Near Sector 15 Metro Station, Noida</p>
-
-      <h4>Nearby Areas We Serve</h4>
-      <p>
-        Sector 2, 12, 15, 16, 18, 31, 61, 62, 63, Greater Noida (Naya Bans,
-        Sector 10, Sector 6), Noida City Center, Noida Extension and more.
-      </p>
-
-      <p class="highlight">
-        Even 10–15 minutes of extra travel can give you the best industry-ready training
-        worth your investment.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- Professional Footer -->
-<footer class="main-footer">
-  <div class="container footer-grid">
-
-    <!-- Students Zone -->
-    <div>
-      <h4>Students Zone</h4>
-      <ul>
-        <li>Blog</li>
-        <li>Tutorials</li>
-        <li>Video Reviews</li>
-        <li>Interview Questions</li>
-        <li>Placed Students List</li>
-      </ul>
-    </div>
-
-    <!-- Company -->
-    <div>
-      <h4>Company</h4>
-      <ul>
-        <li>About Us</li>
-        <li>Services</li>
-        <li>Branches</li>
-        <li>Corporate Training</li>
-        <li>Hire Talent</li>
-        <li>Careers</li>
-      </ul>
-    </div>
-
-    <!-- Top Courses -->
-    <div>
-      <h4>Top Online Courses</h4>
-      <ul>
-        <li>Data Science Training</li>
-        <li>Python Training</li>
-        <li>Machine Learning</li>
-        <li>Artificial Intelligence</li>
-        <li>AWS Training</li>
-        <li>DevOps Training</li>
-      </ul>
-    </div>
-
-    <!-- Policies -->
-    <div>
-      <h4>Legal & Policies</h4>
-      <ul>
-        <li>Terms & Conditions</li>
-        <li>Privacy Policy</li>
-        <li>Refund Policy</li>
-        <li>Cookie Policy</li>
-      </ul>
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    © 2026 Certed Technologies | All Rights Reserved
-  </div>
 </footer>
 
 
@@ -1759,14 +1746,175 @@ footer {
   color: #aaa;
 }
 
-/* =====================================
-   Responsive Design
-===================================== */
 
-@media (max-width: 900px) {
+
+/* ============================================
+   RESPONSIVE FIX (ADD THIS AT BOTTOM)
+============================================ */
+
+/* Images Responsive */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* HERO SECTION */
+@media (max-width: 991px) {
+
+  .corporate-hero {
+    padding: 80px 0;
+    text-align: center;
+  }
+
+  .hero-left h1 {
+    font-size: 28px;
+  }
+
+  .hero-left p {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-buttons a {
+    width: 100%;
+    margin: 0;
+  }
+
+  .form-card {
+    margin-top: 25px;
+  }
+}
+
+/* ============================================
+   COMPLETE MOBILE RESPONSIVE FOOTER FIX
+============================================ */
+
+/* Footer Grid Desktop */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Tablet View */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+}
+
+/* ============================= */
+/* 📱 Mobile View (Main Fix) */
+/* ============================= */
+
+@media (max-width: 576px) {
+
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;   /* Single Column */
+    gap: 30px;
+  }
+
+  .footer-col {
+    width: 100%;
+  }
+
+  .footer h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .footer p,
+  .footer li,
+  .footer a {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .footer ul {
+    padding-left: 0;
+  }
+
+  .footer ul li {
+    list-style: none;
+    margin-bottom: 8px;
+  }
+
+  /* Social Icons Center Align */
+  .social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+  }
+
+  .social-icons a {
+    font-size: 18px;
+  }
+
+  /* Contact Icons Alignment */
+  .footer .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+}
+
+/* CONTACT SECTION */
+@media (max-width: 991px) {
   .contact-grid {
     grid-template-columns: 1fr;
   }
 }
+
+/* TESTIMONIALS */
+@media (max-width: 768px) {
+  .testimonial-slider {
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  .testimonial-card {
+    min-width: 100%;
+  }
+}
+
+/* TOOLS SECTION */
+@media (max-width: 576px) {
+  #tools .tools {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #tools .tools img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* NAVBAR */
+@media (max-width: 991px) {
+  .navbar-nav {
+    text-align: center;
+    padding-top: 15px;
+  }
+
+  .navbar-nav .nav-item {
+    margin-bottom: 10px;
+  }
+}
+
+
+
+
 
 </style>
